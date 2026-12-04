@@ -79,7 +79,7 @@
 <p>Om du redan har ett sCollect-bibliotek (t.ex. på en extern hårddisk) väljer du <strong>Arkiv &gt; Välj ett annat bibliotek&hellip;</strong> och navigerar till bibliotekets huvudmapp (mappen där <code>.scollect</code>-paketet ligger). Alternativt kan du dubbelklicka på <code>.scollect</code>-paketet i Finder; sCollect frågar då vid behov efter den omgivande mappen, så att även omslag och mediefiler är tillgängliga.</p>
 
 <aside>
-<strong>Tips:</strong> Du kan ha flera bibliotek och växla mellan dem via <strong>Arkiv &gt; Välj ett annat bibliotek&hellip;</strong>. Senast använda bibliotek visas i undermenyn. Vid byte slutförs först en pågående synkronisering eller filorganisering på ett korrekt sätt.
+<strong>Tips:</strong> Du kan ha flera bibliotek och växla mellan dem via <strong>Arkiv &gt; Välj ett annat bibliotek&hellip;</strong>. Senast använda bibliotek finns under <strong>Arkiv &gt; Öppna senaste</strong>. Ett bibliotek på en skiva som inte är ansluten visas nedtonat; <strong>Rensa menyn</strong> tömmer listan. Vid byte slutförs först en pågående synkronisering eller filorganisering på ett korrekt sätt.
 </aside>
 
 <aside>
@@ -255,6 +255,7 @@
 
 <h3>Känna igen länkade objekt</h3>
 <p>Den valfria kolumnen <strong>Länkad</strong> &ndash; kolumnrubriken visar en kedjesymbol &ndash; markerar med en bock de objekt vars fil ligger utanför mediemapparna. Det är filerna som importerats med <strong>Lämna kvar på plats</strong>: sCollect kommer bara ihåg var de ligger. Utan bock ligger filen i en mediemapp i biblioteket. Eftersom importläget kan ändras före varje import innehåller ett bibliotek ofta båda. Ett klick på kolumnrubriken sorterar efter den och samlar alla länkade objekt. Bocken är bara en visning &ndash; den går inte att klicka på, eftersom ett byte skulle innebära att filen flyttas.</p>
+<p>Den valfria kolumnen <strong>Sökväg</strong> visar var filen ligger på disken &ndash; för länkade objekt platsen för originalfilen. Om kolumnen är för smal kortas sökvägen av i mitten; hela sökvägen visas när pekaren vilar på den.</p>
 <p>I snabbmenyn för ett länkat objekt finns två Finder-kommandon: <strong>Visa i Finder</strong> leder till originalfilen på dess egen plats, <strong>Visa länken i Finder</strong> till länken som sCollect har skapat för den i mediemappen. Om originalfilen inte längre finns saknas det andra kommandot, och <strong>Visa i Finder</strong> visar länken.</p>
 
 
@@ -335,7 +336,7 @@
 <li><strong>Sök/Ersätt:</strong> Sök och ersätt text i ett eller flera fält.</li>
 <li><strong>Byt/kopiera fält:</strong> Byta innehållet i två fält (t.ex. Artist &#8596; Albumartist) &ndash; eller överföra värdet från det ena till det andra <em>enkelriktat</em>. Knappen namnger då riktningen (t.ex. &laquo;Titel &#8594; Kommentar&raquo;), så att det syns vilket fält som skrivs över. Tillhörande sorteringsfält följer med automatiskt. <strong>Kopiering frågar först</strong>, för den går inte att ångra: målet förlorar sitt tidigare innehåll, och där källan är tom töms även målet.</li>
 <li><strong>Lägg till i titel:</strong> Lägg till text i början eller slutet av titeln.</li>
-<li><strong>Datum till titel:</strong> Infoga filens ändringsdatum i titeln.</li>
+<li><strong>Datum till titel:</strong> Flytta ett datum som redan står i titeln (t.ex. 15.03.2024 eller 20240315) till början eller slutet av titeln, i enhetlig form 2024-03-15.</li>
 <li><strong>Dela:</strong> Dela ett fälts innehåll vid en avgränsare i två målfält (kopiera eller klipp ut källfältet). Numeriska fält (spår-/disk-/satsnummer, år) stöds; poster utan tal hoppas över.</li>
 <li><strong>Separera namn och sortering:</strong> Löser upp en kommasorteringsform (t.ex. &laquo;Lennon, John&raquo;) i poster med tomt sorteringsfält: ursprungsvärdet flyttas till sorteringsfältet och namnfältet (Titel, Artist, Albumartist, Album eller Kompositör) vänds till naturlig ordning (&laquo;John Lennon&raquo;). Tvetydiga fall med flera kommatecken är inte ikryssade från början.</li>
 <li><strong>Nummer från filnamn:</strong> fyller för ljudfiler som redan finns i biblioteket i tomma spår- och skivnummer från fil- och mappnamnet (som importen, se <a href="#import">avsnitt 3</a>) och skriver in dem i filen &ndash; utom för filer som importerats med <strong>Lämna kvar på plats</strong>. Det är originalets namn som läses; en kopierad fil har i biblioteket det namn som sCollect gav den &ndash; om numret bara fanns i det gamla namnet, importera mappen igen.</li>
@@ -399,6 +400,11 @@
 <p>sCollect kan komma ihåg den senast nådda uppspelningspositionen för varje post och nästa gång fortsätta därifrån &ndash; precis som i en ljudbok eller podd. Om en position sparas anger du <strong>globalt per medietyp</strong> under <strong>Inställningar &gt; Uppspelning/Spellista &gt; Kom ihåg uppspelningsposition</strong> (som standard på för alla filmtyper och alla ljudtyper utom musik &ndash; alltså även ljudbok, podd och ljudinspelning &ndash;, av för musik).</p>
 <p>När uppspelningen återupptas vid en sparad position visas kort knappen <strong>&laquo;Från början&raquo;</strong> &ndash; ett klick startar spåret från början i stället.</p>
 
+<h3 id="lesen">Läsa böcker</h3>
+<p>Dubbelklicka på en bok för att öppna den i <strong>läsfönstret</strong> i sCollect &ndash; PDF:er, EPUB:er och serier i formatet CBZ, även om de ligger under Diverse. Det som spelas fortsätter att spela. Du bläddrar med piltangenterna, med pilarna längst ned i fönstret och i EPUB:er med ett klick i sidans vänstra eller högra marginal. Högst upp i fönstret öppnar <strong>&laquo;Innehållsförteckning&raquo;</strong> kapitlen; i EPUB:er ställer du under <strong>&laquo;Utseende&raquo;</strong> in texten (<strong>&laquo;Mindre text&raquo;</strong>, <strong>&laquo;Större text&raquo;</strong>) och <strong>&laquo;Bakgrund&raquo;</strong>: <strong>&laquo;Ljus&raquo;</strong>, <strong>&laquo;Sepia&raquo;</strong> eller <strong>&laquo;Mörk&raquo;</strong>. Fönstret kommer ihåg storlek och läge; helskärmsläge når du som i alla fönster med den gröna knappen.</p>
+<p>sCollect kommer ihåg var du är &ndash; i PDF:er sidan, i EPUB:er kapitlet och stället i det, i serier bilden &ndash; och öppnar boken där igen. Om stället sparas styr du som för ljudböcker med <strong>Kom ihåg uppspelningsposition</strong>; för böcker är det på från början. Läser du till sista sidan räknas det som en uppspelning, och nästa gång börjar boken från början. I redigeraren står stället på fliken <strong>Filinfo</strong> under <strong>&laquo;Läsning&raquo;</strong>; <strong>&laquo;Läs från början&raquo;</strong> återställer det.</p>
+<p>Böcker med kopieringsskydd och format som läsfönstret inte känner till (till exempel MOBI, AZW eller CBR) öppnar sCollect som tidigare i standardappen.</p>
+
 <h3>Fasta start- och stoppmarkeringar</h3>
 <p>I metadataredigeraren kan du på fliken <strong>Filinfo</strong>, avsnittet <strong>Uppspelning</strong>, ange fasta markeringar: posten spelas då bara upp från <strong>Start</strong> till <strong>Stopp</strong> &ndash; praktiskt för att hoppa över ett förspel eller tystnad i slutet. Tider i formatet <code>MMM:SS</code>, tusendelar efter kommatecknet (t.ex. <code>3:45,500</code>). Knappen <strong>&laquo;Använd&raquo;</strong> ställer in respektive fält på den aktuella uppspelningspositionen.</p>
 <aside>
@@ -443,7 +449,7 @@
 <h3>Standardspellistor</h3>
 <p>När du pekar på rubriken &laquo;Spellistor&raquo; i sidofältet visas tre knappar bredvid: <strong>+</strong> för en ny spellista, kugghjulet för en smart spellista och mappsymbolen för en mapp. Poster lägger du till genom att dra dem från medielistan eller via snabbmenyn &laquo;Lägg till i spellista&raquo;; &laquo;Ta bort endast från spellistan&raquo; tar bort dem igen utan att radera dem ur biblioteket.</p>
 
-<p>En spellista under en kategori (t.ex. Ljud) tar bara emot poster från den kategorin. För en blandad lista använder du spellistorna längst ned i sidofältet. När du raderar en spellista eller en mapp frågar sCollect först; en mapp tar med sig sina spellistor, men posterna själva finns kvar i biblioteket.</p>
+<p>En spellista under en kategori (t.ex. Ljud) tar bara emot poster från den kategorin. För en blandad lista använder du spellistorna längst ned i sidofältet. När du raderar en spellista eller en mapp frågar sCollect först; en mapp tar med sig sina spellistor, men posterna själva finns kvar i biblioteket. <strong>Redigera &gt; Ångra</strong> (<kbd>&#8984;Z</kbd>) hämtar tillbaka en raderad spellista.</p>
 
 <p>Drar du filer från <strong>Finder</strong> till en spellista importeras de först &ndash; med importdialog och dubblettidentifiering &ndash; och hamnar därefter i listan; se <a href="#import">Importera media</a> (avsnitt 3).</p>
 

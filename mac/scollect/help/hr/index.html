@@ -79,7 +79,7 @@
 <p>Ako već imate sCollect medijateku (npr. na vanjskom disku), odaberite <strong>Datoteka &gt; Odaberi drugu medijateku&hellip;</strong> i navigirajte do glavne mape medijateke (mape u kojoj se nalazi paket <code>.scollect</code>). Alternativno možete dvaput kliknuti paket <code>.scollect</code> u Finderu; sCollect će tada po potrebi pitati za okolnu mapu kako bi i omoti i medijske datoteke bili dostupni.</p>
 
 <aside>
-<strong>Savjet:</strong> Možete imati više medijateka i prebacivati se među njima putem <strong>Datoteka &gt; Odaberi drugu medijateku&hellip;</strong> Nedavno korištene medijateke pojavljuju se u podizborniku. Pri prebacivanju se najprije uredno dovrši pokrenuta sinkronizacija ili organizacija datoteka.
+<strong>Savjet:</strong> Možete imati više medijateka i prebacivati se među njima putem <strong>Datoteka &gt; Odaberi drugu medijateku&hellip;</strong> Nedavno korištene medijateke nalaze se pod <strong>Datoteka &gt; Otvori nedavne stavke</strong>. Medijateka na disku koji nije priključen prikazuje se zasivljeno; <strong>Očisti izbornik</strong> prazni popis. Pri prebacivanju se najprije uredno dovrši pokrenuta sinkronizacija ili organizacija datoteka.
 </aside>
 
 <aside>
@@ -255,6 +255,7 @@
 
 <h3>Prepoznavanje povezanih objekata</h3>
 <p>Neobavezni stupac <strong>Povezano</strong> &ndash; u zaglavlju mu je simbol lanca &ndash; kvačicom označava objekte čija se datoteka nalazi izvan medijskih mapa. To su datoteke uvezene mogućnošću <strong>Ostavi na mjestu</strong>: sCollect pamti samo gdje se nalaze. Bez kvačice datoteka je u medijskoj mapi medijateke. Budući da se način uvoza može promijeniti prije svakog uvoza, medijateka često sadrži oboje. Klik na zaglavlje stupca sortira po njemu i okuplja sve povezane objekte. Kvačica služi samo za prikaz &ndash; ne može se kliknuti jer bi promjena značila premještanje datoteke.</p>
+<p>Neobavezni stupac <strong>Putanja</strong> prikazuje gdje se datoteka nalazi na disku &ndash; kod povezanih stavki lokaciju izvorne datoteke. Ako je stupac preuzak, putanja se skraćuje u sredini; cijela putanja prikazuje se kad pokazivač miruje na njoj.</p>
 <p>U kontekstnom izborniku povezanog objekta nalaze se dvije stavke za Finder: <strong>Prikaži u Finderu</strong> vodi do izvorne datoteke na njezinu vlastitom mjestu, a <strong>Prikaži poveznicu u Finderu</strong> do poveznice koju je sCollect za nju stvorio u medijskoj mapi. Ako izvorne datoteke više nema, druga stavka nedostaje, a <strong>Prikaži u Finderu</strong> prikazuje poveznicu.</p>
 
 
@@ -335,7 +336,7 @@
 <li><strong>Pronađi/Zamijeni:</strong> Pretraživanje i zamjena teksta u jednom ili više polja.</li>
 <li><strong>Zamijeni/kopiraj polja:</strong> Zamijeniti sadržaj dvaju polja (npr. Izvođač &#8596; Izvođač albuma) &ndash; ili preuzeti vrijednost jednoga u drugo <em>jednosmjerno</em>. Gumb pritom imenuje smjer (npr. &laquo;Naslov &#8594; Komentar&raquo;), kako bi se vidjelo koje se polje prepisuje. Pripadajuća polja za razvrstavanje vode se automatski. <strong>Kopiranje pita</strong>, jer nije poništivo: odredište gubi svoj dosadašnji sadržaj, a ondje gdje je izvor prazan prazni se i odredište.</li>
 <li><strong>Dopuni naslov:</strong> Dodavanje teksta na početak ili kraj naslova.</li>
-<li><strong>Datum u naslov:</strong> Umetanje datuma izmjene datoteke u naslov.</li>
+<li><strong>Datum u naslov:</strong> Premještanje datuma koji već stoji u naslovu (npr. 15.03.2024 ili 20240315) na početak ili kraj naslova, u jedinstvenom obliku 2024-03-15.</li>
 <li><strong>Razdvoji:</strong> Razdvajanje sadržaja polja na razdjelniku u dva odredišna polja (kopiranje ili izrezivanje izvornog polja). Podržana su i brojčana polja (broj pjesme/diska/stavka, godina); unosi bez broja se preskaču.</li>
 <li><strong>Razdvoji ime i sortiranje:</strong> Razrješava oblik sortiranja sa zarezom (npr. &laquo;Lennon, John&raquo;) u stavkama s praznim poljem sortiranja: izvorna vrijednost ide u polje sortiranja, a polje imena (Naslov, Izvođač, Izvođač albuma, Album ili Skladatelj) okreće se u prirodni redoslijed (&laquo;John Lennon&raquo;). Višeznačni slučajevi s više zareza isprva nisu označeni.</li>
 <li><strong>Brojevi iz naziva datoteke:</strong> kod zvučnih datoteka koje su već u medijateci popunjava prazne brojeve pjesama i diskova iz naziva datoteke i mape (kao uvoz, vidi <a href="#import">odjeljak 3</a>) te ih upisuje u datoteku &ndash; osim kod datoteka preuzetih s opcijom <strong>Ostavi na mjestu</strong>. Čita se naziv izvornika; kopirana datoteka u medijateci nosi naziv koji joj je dao sCollect &ndash; ako je broj stajao samo u starom nazivu, ponovno uvezite mapu.</li>
@@ -399,6 +400,11 @@
 <p>sCollect može za svaku stavku zapamtiti posljednji dosegnuti položaj reprodukcije i sljedeći put nastaviti od tog mjesta &ndash; kao kod audioknjige ili podcasta. Hoće li se položaj zapamtiti, određujete <strong>globalno po vrsti medija</strong> u <strong>Postavke &gt; Reprodukcija/Popis za reprodukciju &gt; Zapamti položaj reprodukcije</strong> (prema zadanom uključeno za sve filmske vrste i sve zvučne vrste osim glazbe &ndash; dakle i za Audioknjigu, Podcast i Zvučnu snimku &ndash;, isključeno za glazbu).</p>
 <p>Kada se reprodukcija nastavi od zapamćenog položaja, nakratko se pojavi gumb <strong>&laquo;Od početka&raquo;</strong> &ndash; klik umjesto toga pokreće pjesmu od početka.</p>
 
+<h3 id="lesen">Čitanje knjiga</h3>
+<p>Dvostrukim klikom na knjigu otvarate je u <strong>prozoru za čitanje</strong> aplikacije sCollect &ndash; PDF, EPUB i stripove u formatu CBZ, čak i kada se nalaze pod <em>Razno</em>. Ono što se upravo reproducira pritom svira dalje. Listati možete tipkama sa strelicama, strelicama na dnu prozora, a kod EPUB-a i klikom na lijevi ili desni rub stranice. Na vrhu prozora <strong>&laquo;Sadržaj&raquo;</strong> otvara poglavlja; kod EPUB-a pod <strong>&laquo;Izgled&raquo;</strong> podešavate font (<strong>&laquo;Manji font&raquo;</strong>, <strong>&laquo;Veći font&raquo;</strong>) i <strong>&laquo;Pozadina&raquo;</strong>: <strong>&laquo;Svijetla&raquo;</strong>, <strong>&laquo;Sepija&raquo;</strong> ili <strong>&laquo;Tamna&raquo;</strong>. Prozor pamti svoju veličinu i položaj; prikaz preko cijelog zaslona uključujete kao kod svakog prozora zelenim gumbom.</p>
+<p>sCollect pamti gdje ste stali &ndash; kod PDF-a stranicu, kod EPUB-a poglavlje i mjesto u njemu, kod stripova sliku &ndash; i tamo ponovno otvara knjigu. Hoće li se mjesto zapamtiti, određujete kao kod audioknjiga opcijom <strong>Zapamti položaj reprodukcije</strong>; za knjige je to od početka uključeno. Ako pročitate do posljednje stranice, to se broji kao reprodukcija, a sljedeći put knjiga počinje od početka. U uređivaču mjesto stoji na kartici <strong>Info datoteke</strong> pod <strong>&laquo;Čitanje&raquo;</strong>; <strong>&laquo;Čitaj od početka&raquo;</strong> ga vraća na početak.</p>
+<p>Knjige sa zaštitom od kopiranja i formate koje prozor za čitanje ne poznaje (npr. MOBI, AZW ili CBR) sCollect kao i dosad otvara u zadanoj aplikaciji.</p>
+
 <h3>Fiksne oznake početka i kraja</h3>
 <p>U uređivaču metapodataka možete postaviti fiksne oznake na kartici <strong>Info datoteke</strong>, u odjeljku <strong>Reprodukcija</strong>: stavka se tada reproducira samo od <strong>Početka</strong> do <strong>Kraja</strong> &ndash; korisno za preskakanje uvodne špice ili tišine na kraju. Vremena u formatu <code>MMM:SS</code>, tisućinke iza zareza (npr. <code>3:45,500</code>). Gumb <strong>&laquo;Primijeni&raquo;</strong> postavlja odgovarajuće polje na trenutni položaj reprodukcije.</p>
 <aside>
@@ -443,7 +449,7 @@
 <h3>Standardni popisi</h3>
 <p>Pokažete li u bočnoj traci na naslov &laquo;Popisi za reprodukciju&raquo;, pokraj njega pojavljuju se tri gumba: <strong>+</strong> za novi popis za reprodukciju, zupčanik za pametni popis i simbol mape za mapu. Stavke dodajete povlačenjem iz popisa medija (drag&amp;drop) ili putem kontekstnog izbornika &laquo;Dodaj na popis za reprodukciju&raquo;; &laquo;Ukloni samo s popisa za reprodukciju&raquo; ih ponovno uklanja, a da ih ne briše iz medijateke.</p>
 
-<p>Popis za reprodukciju unutar kategorije (npr. Audio) prima samo stavke te kategorije. Za mješoviti popis koristite &laquo;Popisi za reprodukciju&raquo; sasvim dolje u bočnoj traci. Pri brisanju popisa ili mape sCollect traži potvrdu; mapa sa sobom uzima svoje popise, a same stavke ostaju u medijateci.</p>
+<p>Popis za reprodukciju unutar kategorije (npr. Audio) prima samo stavke te kategorije. Za mješoviti popis koristite &laquo;Popisi za reprodukciju&raquo; sasvim dolje u bočnoj traci. Pri brisanju popisa ili mape sCollect traži potvrdu; mapa sa sobom uzima svoje popise, a same stavke ostaju u medijateci. <strong>Uredi &gt; Vrati</strong> (<kbd>&#8984;Z</kbd>) vraća izbrisani popis.</p>
 
 <p>Povučete li datoteke iz <strong>Findera</strong> na popis za reprodukciju, najprije se uvoze &ndash; s dijalogom uvoza i otkrivanjem duplikata &ndash; a zatim dolaze na popis; vidite <a href="#import">Uvoz medija</a> (odjeljak 3).</p>
 

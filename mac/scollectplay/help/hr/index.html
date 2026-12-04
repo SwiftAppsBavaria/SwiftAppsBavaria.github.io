@@ -110,7 +110,7 @@
 <h3>Popis medija</h3>
 <ul>
 
-<li><strong>Prilagodi stupce:</strong> Desni klik na zaglavlje stupca &gt; <em>Prilagodi stupce&hellip;</em> odabire vidljive stupce. Vidljivost, redoslijed i širine vrijede zasebno za svaku vrstu medija odnosno popis za reprodukciju; kod sCollect medijateke sCollectPlay ondje postavljene stupce preuzima kao polazište, a vaše promjene pamti na ovom Macu.</li>
+<li><strong>Prilagodi stupce:</strong> Desni klik na zaglavlje stupca &gt; <em>Prilagodi stupce&hellip;</em> odabire vidljive stupce. Vidljivost, redoslijed i širine vrijede zasebno za svaku vrstu medija odnosno popis za reprodukciju; kod sCollect medijateke sCollectPlay ondje postavljene stupce preuzima kao polazište, a vaše promjene pamti na ovom Macu. Neobavezni stupac <strong>Putanja</strong> prikazuje gdje se datoteka nalazi na disku &ndash; kod povezanih stavki lokaciju izvorne datoteke. Ako je stupac preuzak, putanja se skraćuje u sredini; cijela putanja prikazuje se kad pokazivač miruje na njoj.</li>
 
 
 <li><strong>Sortiranje:</strong> Klik na zaglavlje stupca sortira po tom stupcu; ponovni klik mijenja redoslijed. Držite <strong>Shift</strong> da dodate još jedan stupac kao sekundarno sortiranje &ndash; aktivni stupci pokazuju strelicu i redni broj (npr. <code>Album&darr;1</code>, <code>Izvođač&uarr;2</code>). <strong>Alt-klikom</strong> (Option) na aktivno zaglavlje stupca taj se stupac opet uklanja iz sortiranja. Desni klik na zaglavlje nudi <em>Poništi sortiranje</em> kako bi se opet sortiralo samo po glavnom stupcu. Svaki popis za reprodukciju sortira se zasebno; njegov stupac <strong>Br.</strong> &ndash; položaj u popisu za reprodukciju &ndash; vraća izvorni redoslijed.</li>
@@ -158,6 +158,11 @@
 
 <h3>Reprodukcija videa</h3>
 <p>Filmovi se otvaraju u zasebnom video prozoru; na kraju filma reprodukcija se nastavlja sljedećim naslovom, ako je za njegovu vrstu medija uključeno <strong>Nastavi reprodukciju na kraju</strong>. Zvučne zapise i titlove možete mijenjati u izborniku <strong>Reprodukcija</strong>. Pomoću <kbd>&#8984;&#8963;F</kbd> prelazite u prikaz preko cijelog zaslona.</p>
+
+<h3 id="lesen">Čitanje knjiga</h3>
+<p>Dvostrukim klikom na knjigu otvarate je u <strong>prozoru za čitanje</strong> aplikacije sCollectPlay &ndash; PDF, EPUB i stripove u formatu CBZ. Ono što se upravo reproducira pritom svira dalje. Listati možete tipkama sa strelicama, strelicama na dnu prozora, a kod EPUB-a i klikom na lijevi ili desni rub stranice. Na vrhu prozora <strong>&laquo;Sadržaj&raquo;</strong> otvara poglavlja; kod EPUB-a pod <strong>&laquo;Izgled&raquo;</strong> podešavate font (<strong>&laquo;Manji font&raquo;</strong>, <strong>&laquo;Veći font&raquo;</strong>) i <strong>&laquo;Pozadina&raquo;</strong>: <strong>&laquo;Svijetla&raquo;</strong>, <strong>&laquo;Sepija&raquo;</strong> ili <strong>&laquo;Tamna&raquo;</strong>. Prozor pamti svoju veličinu i položaj; prikaz preko cijelog zaslona uključujete kao kod svakog prozora zelenim gumbom.</p>
+<p>sCollectPlay pamti gdje ste stali &ndash; kod PDF-a stranicu, kod EPUB-a poglavlje i mjesto u njemu, kod stripova sliku &ndash; i tamo ponovno otvara knjigu. Pritom ne mijenja ništa u medijateci: mjesto ostaje u aplikaciji sCollectPlay. Ako je sCollect za knjigu već zapamtio mjesto, sCollectPlay pri prvom otvaranju počinje ondje. Ako pročitate do posljednje stranice, to se broji kao reprodukcija, kao kod naslova koji je reproduciran do kraja, a sljedeći put knjiga počinje od početka.</p>
+<p>Knjige sa zaštitom od kopiranja i formate koje prozor za čitanje ne poznaje (npr. MOBI, AZW ili CBR) sCollectPlay kao i dosad otvara u zadanoj aplikaciji.</p>
 
 <h3>Vanjska reprodukcija</h3>
 <p>Neke formate macOS odnosno AVFoundation ne podržava izravno. sCollectPlay to prepoznaje i takve datoteke automatski otvara u vanjskom playeru:</p>
@@ -215,7 +220,7 @@
 <li><strong>Stvaranje:</strong> Plus pokraj <em>Moji popisi za reprodukciju</em> nudi <em>Novi popis za reprodukciju&hellip;</em> i <em>Novi pametni popis za reprodukciju&hellip;</em>.</li>
 <li><strong>Punjenje:</strong> <em>Dodaj na popis za reprodukciju</em> u kontekstnom izborniku popisa medija dodaje označene pjesme na popis ili stvara novi; u vlastitom popisu <em>Ukloni s popisa za reprodukciju</em> ponovno ih uklanja.</li>
 <li><strong>Pametni popisi za reprodukciju</strong> sami se sastavljaju prema pravilima; <em>Uredi</em> u kontekstnom izborniku mijenja pravila.</li>
-<li><strong>Preimenovanje, brisanje, slanje u Apple Music, izvoz za VLC:</strong> putem kontekstnog izbornika popisa za reprodukciju.</li>
+<li><strong>Preimenovanje, brisanje, slanje u Apple Music, izvoz za VLC:</strong> putem kontekstnog izbornika popisa za reprodukciju. <strong>Uredi &gt; Vrati</strong> (<kbd>&#8984;Z</kbd>) vraća izbrisani popis za reprodukciju.</li>
 </ul>
 <p>Vlastite popise za reprodukciju sCollectPlay sprema na ovom Macu, nikad u medijateku ili XML; njihove pjesme ponovno pronalazi prema putanji datoteke, i nakon novog skeniranja.</p>
 

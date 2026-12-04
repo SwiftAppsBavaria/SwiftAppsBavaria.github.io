@@ -110,7 +110,7 @@
 <h3>曲目列表</h3>
 <ul>
 
-<li><strong>自訂直欄：</strong>按右鍵點選欄位標題 &gt; <em>自訂直欄&hellip;</em>即可選擇要顯示的欄位。顯示狀態、順序與寬度會依媒體類型或播放清單分別套用；若是 sCollect 媒體庫，sCollectPlay 會沿用那裡的欄位設定作為初始值，你的變更則會記在這部 Mac 上。</li>
+<li><strong>自訂直欄：</strong>按右鍵點選欄位標題 &gt; <em>自訂直欄&hellip;</em>即可選擇要顯示的欄位。顯示狀態、順序與寬度會依媒體類型或播放清單分別套用；若是 sCollect 媒體庫，sCollectPlay 會沿用那裡的欄位設定作為初始值，你的變更則會記在這部 Mac 上。 可顯示的<strong>路徑</strong>欄位顯示檔案在磁碟上的位置——對於連結的項目，顯示原始檔案的位置。欄位太窄時，路徑會在中間截斷；將指標停留在上面即可看到完整路徑。</li>
 
 
 <li><strong>排序：</strong>點一下欄位標題即可依該欄位排序；再次點選會反轉順序。按住 <strong>Shift</strong> 可再加入一欄作為次級排序 &ndash; 處於排序中的欄會顯示箭頭和順序編號（例如 <code>專輯&darr;1</code>、<code>演出者&uarr;2</code>）。在處於排序中的欄標題上 <strong>Option-點按</strong>，可把該欄重新移出排序。按右鍵點按欄標題會提供<em>重設排序</em>，以便重新只依主欄排序。每個播放清單各自排序；其<strong>編號</strong>欄位 &ndash; 即在播放清單中的位置 &ndash; 可恢復原始順序。</li>
@@ -158,6 +158,11 @@
 
 <h3>播放影片</h3>
 <p>電影會在獨立的影片視窗中開啟；一部電影結束後，如果其媒體類型開啟了<strong>結束後繼續播放</strong>，會繼續播放下一首曲目。音軌和字幕可以在<strong>播放</strong>選單中切換。按 <kbd>&#8984;&#8963;F</kbd> 可切換到全螢幕模式。</p>
+
+<h3 id="lesen">閱讀圖書</h3>
+<p>連按兩下一本圖書，即可在 sCollectPlay 的<strong>閱讀視窗</strong>中開啟 &ndash; 支援 PDF、EPUB 以及 CBZ 格式的漫畫。正在播放的內容會繼續播放。翻頁可以使用方向鍵或視窗底部的箭頭，在 EPUB 中也可以點選頁面的左側或右側邊緣。視窗頂部的<strong>「目錄」</strong>可開啟章節；在 EPUB 中，可在<strong>「外觀」</strong>下設定字體大小（<strong>「縮小字體」</strong>、<strong>「放大字體」</strong>）和<strong>「背景」</strong>：<strong>「淺色」</strong>、<strong>「棕褐色」</strong>或<strong>「深色」</strong>。視窗會記住大小和位置；與其他視窗一樣，透過綠色按鈕進入全螢幕。</p>
+<p>sCollectPlay 會記住你讀到的位置 &ndash; PDF 記住頁面，EPUB 記住章節及其中的位置，漫畫記住圖片 &ndash; 下次從該處重新開啟圖書。這不會更改媒體庫：位置儲存在 sCollectPlay 中。如果 sCollect 已為某本圖書記住了位置，sCollectPlay 第一次開啟它時就從那裡開始。讀到最後一頁時，像播放完畢的曲目一樣計為一次播放，下次圖書會從頭開始。</p>
+<p>帶有拷貝保護的圖書以及閱讀視窗不支援的格式（例如 MOBI、AZW 或 CBR），sCollectPlay 仍會像以前一樣以預設程式開啟。</p>
 
 <h3>外部播放</h3>
 <p>某些格式不被 macOS 或 AVFoundation 直接支援。sCollectPlay 偵測到這種情況，並自動在外部播放器中開啟這些檔案：</p>
@@ -215,7 +220,7 @@
 <li><strong>建立：</strong><em>我的播放清單</em>旁的加號提供<em>新增播放清單&hellip;</em>和<em>新增智慧型播放清單&hellip;</em>。</li>
 <li><strong>加入：</strong>曲目列表快速選單中的<em>加入播放清單</em>會將標示的曲目加入某個播放清單，或建立新的播放清單；在自己的播放清單中，<em>從播放清單移除</em>可再將曲目移出。</li>
 <li><strong>智慧型播放清單</strong>會依規則自動組成；快速選單中的<em>編輯</em>可更改規則。</li>
-<li><strong>重新命名、刪除、傳送到 Apple Music、匯出至 VLC：</strong>透過播放清單的快速選單。</li>
+<li><strong>重新命名、刪除、傳送到 Apple Music、匯出至 VLC：</strong>透過播放清單的快速選單。<strong>編輯 &gt; 還原</strong>（<kbd>&#8984;Z</kbd>）可救回已刪除的播放清單。</li>
 </ul>
 <p>sCollectPlay 會將你自己的播放清單儲存在這部 Mac 上，絕不寫入媒體庫或 XML；它會透過檔案路徑重新找到其中的曲目，即使重新掃描後也一樣。</p>
 

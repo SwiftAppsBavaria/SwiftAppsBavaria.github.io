@@ -110,7 +110,7 @@
 <h3>Track List</h3>
 <ul>
 
-<li><strong>Customize columns:</strong> Right-click a column header &gt; <em>Customize Columns&hellip;</em> to choose the visible columns. Visibility, order, and widths apply per media type or playlist; with a sCollect library, sCollectPlay takes the columns from there as a starting point and remembers your changes on this Mac.</li>
+<li><strong>Customize columns:</strong> Right-click a column header &gt; <em>Customize Columns&hellip;</em> to choose the visible columns. Visibility, order, and widths apply per media type or playlist; with a sCollect library, sCollectPlay takes the columns from there as a starting point and remembers your changes on this Mac. The optional <strong>Path</strong> column shows where the file is stored on disk &ndash; for linked items, the location of the original file. If the column is too narrow, the path is shortened in the middle; the full path appears when the pointer rests on it.</li>
 
 
 <li><strong>Sort:</strong> Click a column header to sort by that column; click again to reverse the order. Hold <strong>Shift</strong> to add another column as a secondary sort &ndash; active columns show an arrow and an order number (e.g. <code>Album&darr;1</code>, <code>Artist&uarr;2</code>). <strong>Option-click</strong> an active column header to remove that column from the sort again. Right-clicking a column header offers <em>Reset Sorting</em> to sort by the main column only. Each playlist sorts on its own; its <strong>No.</strong> column &ndash; the position in the playlist &ndash; returns to the original order.</li>
@@ -158,6 +158,11 @@
 
 <h3>Playing Video</h3>
 <p>Movies open in a separate video window; at the end of a movie, playback continues with the next track, provided <strong>Continue playing at end</strong> is turned on for its media type. Audio tracks and subtitles can be switched in the <strong>Playback</strong> menu. Use <kbd>&#8984;&#8963;F</kbd> to toggle full-screen mode.</p>
+
+<h3 id="lesen">Reading Books</h3>
+<p>Double-clicking a book opens it in the sCollectPlay <strong>reading window</strong> &ndash; PDFs, EPUBs and comics in CBZ format. Whatever is playing keeps playing. You can turn pages with the arrow keys, with the arrows at the bottom of the window and, for EPUBs, by clicking the left or right margin of the page. At the top of the window, <strong>&laquo;Table of Contents&raquo;</strong> opens the chapters; for EPUBs, <strong>&laquo;Appearance&raquo;</strong> lets you set the text size (<strong>&laquo;Smaller Text&raquo;</strong>, <strong>&laquo;Larger Text&raquo;</strong>) and the <strong>&laquo;Background&raquo;</strong>: <strong>&laquo;Light&raquo;</strong>, <strong>&laquo;Sepia&raquo;</strong> or <strong>&laquo;Dark&raquo;</strong>. The window remembers its size and position; as with any window, the green button switches to full screen.</p>
+<p>sCollectPlay remembers where you are &ndash; the page for PDFs, the chapter and the position within it for EPUBs, the image for comics &ndash; and reopens the book there. It changes nothing in the library: the position stays in sCollectPlay. If sCollect has already remembered a position for a book, sCollectPlay starts there the first time you open it. If you read to the last page, that counts as a play, just like a track that has played to the end, and next time the book starts from the beginning.</p>
+<p>Books with copy protection and formats the reading window does not know (such as MOBI, AZW or CBR) are opened by sCollectPlay in the default app, as before.</p>
 
 <h3>External Playback</h3>
 <p>Some formats are not natively supported by macOS / AVFoundation. sCollectPlay detects this and opens these files automatically in an external player:</p>
@@ -215,7 +220,7 @@
 <li><strong>Create:</strong> The plus button next to <em>My Playlists</em> offers <em>New Playlist&hellip;</em> and <em>New Smart Playlist&hellip;</em>.</li>
 <li><strong>Fill:</strong> <em>Add to Playlist</em> in the track list&rsquo;s context menu adds the selected tracks to a playlist or creates a new one; in one of your own playlists, <em>Remove from Playlist</em> takes them out again.</li>
 <li><strong>Smart playlists</strong> assemble themselves according to rules; <em>Edit</em> in the context menu changes the rules.</li>
-<li><strong>Rename, delete, send to Apple Music, export for VLC:</strong> via the playlist&rsquo;s context menu.</li>
+<li><strong>Rename, delete, send to Apple Music, export for VLC:</strong> via the playlist&rsquo;s context menu. <strong>Edit &gt; Undo</strong> (<kbd>&#8984;Z</kbd>) brings a deleted playlist back.</li>
 </ul>
 <p>sCollectPlay stores your own playlists on this Mac, never in the library or the XML; it finds their tracks again by file path, even after a new scan.</p>
 

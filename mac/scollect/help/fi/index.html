@@ -79,7 +79,7 @@
 <p>Jos sinulla on jo sCollect-kirjasto (esim. ulkoisella kiintolevyllä), valitse <strong>Tiedosto &gt; Valitse toinen kirjasto&hellip;</strong> ja siirry kirjaston pääkansioon (kansioon, jossa <code>.scollect</code>-paketti sijaitsee). Vaihtoehtoisesti voit kaksoisosoittaa <code>.scollect</code>-pakettia Finderissa; sCollect kysyy tarvittaessa ympäröivää kansiota, jotta myös kansikuvat ja mediatiedostot ovat käytettävissä.</p>
 
 <aside>
-<strong>Vinkki:</strong> Voit omistaa useita kirjastoja ja vaihtaa niiden välillä valitsemalla <strong>Tiedosto &gt; Valitse toinen kirjasto&hellip;</strong>. Viimeksi käytetyt kirjastot näkyvät alavalikossa. Vaihdettaessa käynnissä oleva synkronointi tai tiedostojen järjestely viedään ensin siististi loppuun.
+<strong>Vinkki:</strong> Voit omistaa useita kirjastoja ja vaihtaa niiden välillä valitsemalla <strong>Tiedosto &gt; Valitse toinen kirjasto&hellip;</strong>. Viimeksi käytetyt kirjastot löytyvät kohdasta <strong>Tiedosto &gt; Avaa äskeinen</strong>. Kirjasto, jonka asema ei ole liitettynä, näkyy himmennettynä; <strong>Tyhjennä valikko</strong> tyhjentää luettelon. Vaihdettaessa käynnissä oleva synkronointi tai tiedostojen järjestely viedään ensin siististi loppuun.
 </aside>
 
 <aside>
@@ -255,6 +255,7 @@
 
 <h3>Linkitettyjen kohteiden tunnistaminen</h3>
 <p>Valinnainen <strong>Linkitetty</strong>-sarake &ndash; otsikossa on ketjusymboli &ndash; merkitsee valintamerkillä kohteet, joiden tiedosto on mediakansioiden ulkopuolella. Ne ovat tiedostoja, jotka on tuotu valinnalla <strong>Jätä paikalleen</strong>: sCollect muistaa vain niiden sijainnin. Ilman valintamerkkiä tiedosto on kirjaston mediakansiossa. Koska tuontitavan voi vaihtaa ennen jokaista tuontia, kirjasto sisältää usein molempia. Sarakeotsikon napsauttaminen lajittelee sen mukaan ja kokoaa kaikki linkitetyt kohteet yhteen. Valintamerkki on vain näyttöä varten &ndash; sitä ei voi napsauttaa, koska vaihto tarkoittaisi tiedoston siirtämistä.</p>
+<p>Valinnainen sarake <strong>Polku</strong> näyttää, missä tiedosto sijaitsee levyllä &ndash; linkitetyillä kohteilla alkuperäisen tiedoston sijainnin. Jos sarake on liian kapea, polku lyhennetään keskeltä; koko polku tulee näkyviin, kun osoitin on sen päällä.</p>
 <p>Linkitetyn kohteen kontekstivalikossa on kaksi Finder-kohtaa: <strong>Näytä Finderissa</strong> vie alkuperäiseen tiedostoon sen omassa sijainnissa, <strong>Näytä linkki Finderissa</strong> linkkiin, jonka sCollect on luonut sille mediakansioon. Jos alkuperäistä tiedostoa ei enää ole, toinen kohta puuttuu ja <strong>Näytä Finderissa</strong> näyttää linkin.</p>
 
 
@@ -335,7 +336,7 @@
 <li><strong>Etsi/Korvaa:</strong> Etsi ja korvaa tekstiä yhdestä tai useammasta kentästä.</li>
 <li><strong>Vaihda/kopioi kentät:</strong> Vaihtaa kahden kentän sisällöt keskenään (esim. Esittäjä &#8596; Albumin esittäjä) &ndash; tai siirtää toisen arvon toiseen <em>yhteen suuntaan</em>. Painike nimeää silloin suunnan (esim. &laquo;Nimi &#8594; Kommentti&raquo;), jotta näkyy, mikä kenttä korvataan. Vastaavat lajittelukentät seuraavat automaattisesti mukana. <strong>Kopiointi kysyy ensin</strong>, sillä sitä ei voi kumota: kohde menettää entisen sisältönsä, ja siellä missä lähde on tyhjä, tyhjennetään myös kohde.</li>
 <li><strong>Liitä otsikkoon:</strong> Lisää tekstiä nimen alkuun tai loppuun.</li>
-<li><strong>Päivämäärä otsikkoon:</strong> Lisää tiedoston muokkauspäivämäärä nimeen.</li>
+<li><strong>Päivämäärä otsikkoon:</strong> Siirrä otsikossa jo oleva päivämäärä (esim. 15.03.2024 tai 20240315) otsikon alkuun tai loppuun yhtenäisessä muodossa 2024-03-15.</li>
 <li><strong>Jaa:</strong> Jaa kentän sisältö erottimen kohdalta kahteen kohdekenttään (kopioi tai leikkaa lähdekenttä). Numerokentät (raita-/levy-/osanumero, vuosi) ovat tuettuja; merkinnät ilman tunnistettavaa numeroa ohitetaan.</li>
 <li><strong>Erota nimi ja lajittelu:</strong> Ratkaisee pilkullisen lajittelumuodon (esim. &laquo;Lennon, John&raquo;) kohteissa, joiden lajittelukenttä on tyhjä: alkuperäinen arvo siirtyy lajittelukenttään ja nimikenttä (Nimi, Esittäjä, Albumin esittäjä, Albumi tai Säveltäjä) käännetään luonnolliseen järjestykseen (&laquo;John Lennon&raquo;). Monitulkintaiset, useita pilkkuja sisältävät tapaukset eivät ole alussa valittuina.</li>
 <li><strong>Numerot tiedostonimestä:</strong> täyttää äänitiedostoista, jotka ovat jo kirjastossa, tyhjät kappale- ja levynumerot tiedosto- ja kansionimestä (kuten tuonti, katso <a href="#import">osio 3</a>) ja kirjoittaa ne tiedostoon &ndash; paitsi tiedostoihin, jotka on otettu mukaan valinnalla <strong>Jätä paikalleen</strong>. Luetaan alkuperäisen tiedoston nimi; kopioidulla tiedostolla on kirjastossa nimi, jonka sCollect on sille antanut &ndash; jos numero oli vain vanhassa nimessä, tuo kansio uudelleen.</li>
@@ -399,6 +400,11 @@
 <p>sCollect voi muistaa jokaisen kohteen viimeksi saavutetun toistokohdan ja jatkaa siitä seuraavalla kerralla &ndash; kuten äänikirjassa tai podcastissa. Muistetaanko toistokohta, määrität <strong>yleisesti mediatyypeittäin</strong> kohdassa <strong>Asetukset &gt; Toisto/Soittolista &gt; Muista toistokohta</strong> (oletuksena käytössä kaikille elokuvatyypeille ja kaikille äänityypeille paitsi musiikille &ndash; siis myös äänikirjalle, podcastille ja äänitallenteelle &ndash;, pois käytöstä musiikille).</p>
 <p>Kun toisto jatkuu muistetusta kohdasta, näkyviin tulee hetkeksi painike <strong>&laquo;Alusta&raquo;</strong> &ndash; napsautus käynnistää kappaleen sen sijaan alusta.</p>
 
+<h3 id="lesen">Kirjojen lukeminen</h3>
+<p>Kaksoisnapsautus kirjaan avaa sen sCollectin <strong>lukuikkunaan</strong> &ndash; PDF- ja EPUB-tiedostot sekä CBZ-muotoiset sarjakuvat, myös jos ne ovat kohdassa Sekalaiset. Parhaillaan toistuva jatkuu sillä välin. Sivuja käännät nuolinäppäimillä, ikkunan alareunan nuolilla ja EPUB-tiedostoissa napsauttamalla sivun vasenta tai oikeaa reunaa. Ikkunan yläreunassa <strong>&laquo;Sisällysluettelo&raquo;</strong> avaa luvut; EPUB-tiedostoissa säädät kohdassa <strong>&laquo;Ulkoasu&raquo;</strong> tekstikokoa (<strong>&laquo;Pienempi teksti&raquo;</strong>, <strong>&laquo;Suurempi teksti&raquo;</strong>) ja kohdassa <strong>&laquo;Tausta&raquo;</strong> taustaa: <strong>&laquo;Vaalea&raquo;</strong>, <strong>&laquo;Seepia&raquo;</strong> tai <strong>&laquo;Tumma&raquo;</strong>. Ikkuna muistaa kokonsa ja sijaintinsa; koko näytön tilaan pääset kuten missä tahansa ikkunassa vihreällä painikkeella.</p>
+<p>sCollect muistaa, mihin jäit &ndash; PDF-tiedostoissa sivun, EPUB-tiedostoissa luvun ja kohdan sen sisällä, sarjakuvissa kuvan &ndash; ja avaa kirjan taas siitä. Muistetaanko kohta, määrität kuten äänikirjoissa asetuksella <strong>Muista toistokohta</strong>; kirjoille se on alusta asti käytössä. Jos luet viimeiselle sivulle asti, se lasketaan toistokerraksi, ja seuraavalla kerralla kirja alkaa alusta. Muokkaimessa kohta näkyy välilehdellä <strong>Tiedostotiedot</strong> kohdassa <strong>&laquo;Lukeminen&raquo;</strong>; <strong>&laquo;Lue alusta&raquo;</strong> nollaa sen.</p>
+<p>Kopiosuojatut kirjat ja muodot, joita lukuikkuna ei tunne (esimerkiksi MOBI, AZW tai CBR), sCollect avaa kuten ennenkin oletusappiin.</p>
+
 <h3>Kiinteät aloitus- ja lopetusmerkit</h3>
 <p>Metatietojen muokkaimessa voit asettaa kiinteät merkit välilehdellä <strong>Tiedostotiedot</strong>, osiossa <strong>Toisto</strong>: kohde toistetaan tällöin vain kohdasta <strong>Alku</strong> kohtaan <strong>Loppu</strong> &ndash; kätevää esimerkiksi alkutekstien tai lopun hiljaisuuden ohittamiseen. Ajat muodossa <code>MMM:SS</code>, tuhannesosat pilkun jälkeen (esim. <code>3:45,500</code>). Painike <strong>&laquo;Käytä&raquo;</strong> asettaa kyseisen kentän nykyiseen toistokohtaan.</p>
 <aside>
@@ -443,7 +449,7 @@
 <h3>Tavalliset soittolistat</h3>
 <p>Kun osoitat sivupalkissa otsikkoa &laquo;Soittolistat&raquo;, sen viereen tulee kolme painiketta: <strong>+</strong> uudelle soittolistalle, ratas älykkäälle soittolistalle ja kansiosymboli kansiolle. Kohteita lisätään vetämällä ne medialistasta (drag&amp;drop) tai kontekstivalikon kohdalla &laquo;Lisää soittolistalle&raquo;; &laquo;Poista vain soittolistalta&raquo; poistaa ne jälleen poistamatta niitä kirjastosta.</p>
 
-<p>Kategorian (esim. Ääni) alla oleva soittolista ottaa vastaan vain tämän kategorian kohteita. Sekalaista listaa varten käytä sivupalkin alimpana olevaa osiota &laquo;Soittolistat&raquo;. Soittolistaa tai kansiota poistettaessa sCollect kysyy vahvistuksen; kansio poistaa mukanaan sen soittolistat, mutta itse kohteet jäävät kirjastoon.</p>
+<p>Kategorian (esim. Ääni) alla oleva soittolista ottaa vastaan vain tämän kategorian kohteita. Sekalaista listaa varten käytä sivupalkin alimpana olevaa osiota &laquo;Soittolistat&raquo;. Soittolistaa tai kansiota poistettaessa sCollect kysyy vahvistuksen; kansio poistaa mukanaan sen soittolistat, mutta itse kohteet jäävät kirjastoon. <strong>Muokkaa &gt; Peru</strong> (<kbd>&#8984;Z</kbd>) palauttaa poistetun soittolistan.</p>
 
 <p>Jos vedät tiedostoja <strong>Finderista</strong> soittolistalle, ne tuodaan ensin kirjastoon &ndash; tuonnin valintaikkunan ja kaksoiskappaleiden tunnistuksen kanssa &ndash; ja tulevat vasta sen jälkeen listalle; katso <a href="#import">Median tuonti</a> (osa 3).</p>
 

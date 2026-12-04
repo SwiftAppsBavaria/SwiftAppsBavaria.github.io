@@ -79,7 +79,7 @@
 <p>Jeśli posiadasz już bibliotekę sCollect (np. na dysku zewnętrznym), wybierz <strong>Plik &gt; Wybierz inną bibliotekę&hellip;</strong> i przejdź do głównego folderu biblioteki (folderu, w którym znajduje się pakiet <code>.scollect</code>). Możesz też dwukrotnie kliknąć pakiet <code>.scollect</code> w Finderze; sCollect zapyta wtedy w razie potrzeby o folder nadrzędny, aby dostępne były również okładki i pliki multimedialne.</p>
 
 <aside>
-<strong>Wskazówka:</strong> Możesz posiadać wiele bibliotek i przełączać się między nimi za pomocą <strong>Plik &gt; Wybierz inną bibliotekę&hellip;</strong> Ostatnio używane biblioteki pojawiają się w podmenu. Przy przełączaniu trwająca synchronizacja lub organizacja plików zostaje najpierw poprawnie zakończona.
+<strong>Wskazówka:</strong> Możesz posiadać wiele bibliotek i przełączać się między nimi za pomocą <strong>Plik &gt; Wybierz inną bibliotekę&hellip;</strong> Ostatnio używane biblioteki znajdują się w <strong>Plik &gt; Otwórz ostatnie</strong>. Biblioteka na niepodłączonym dysku jest wyszarzona; <strong>Wyczyść menu</strong> czyści listę. Przy przełączaniu trwająca synchronizacja lub organizacja plików zostaje najpierw poprawnie zakończona.
 </aside>
 
 <aside>
@@ -255,6 +255,7 @@
 
 <h3>Rozpoznawanie powiązanych obiektów</h3>
 <p>Opcjonalna kolumna <strong>Powiązany</strong> &ndash; w jej nagłówku widnieje symbol łańcucha &ndash; oznacza znacznikiem obiekty, których plik znajduje się poza folderami mediów. To pliki zaimportowane z opcją <strong>Pozostaw na miejscu</strong>: sCollect zapamiętuje tylko ich położenie. Bez znacznika plik leży w folderze mediów biblioteki. Ponieważ tryb importu można zmienić przed każdym importem, biblioteka często zawiera oba przypadki. Kliknięcie nagłówka sortuje według tej kolumny i zbiera wszystkie powiązane obiekty razem. Znacznik służy wyłącznie do informacji &ndash; nie da się go kliknąć, ponieważ zmiana oznaczałaby przeniesienie pliku.</p>
+<p>Opcjonalna kolumna <strong>Ścieżka</strong> pokazuje, gdzie plik znajduje się na dysku &ndash; w przypadku elementów powiązanych lokalizację pliku oryginalnego. Jeśli kolumna jest zbyt wąska, ścieżka jest skracana w środku; pełna ścieżka pojawia się po zatrzymaniu nad nią wskaźnika.</p>
 <p>W menu kontekstowym powiązanego obiektu są dwa polecenia Findera: <strong>Pokaż w Finderze</strong> prowadzi do oryginalnego pliku w jego własnym miejscu, <strong>Pokaż dowiązanie w Finderze</strong> do dowiązania, które sCollect utworzył dla niego w folderze mediów. Jeśli oryginalnego pliku już nie ma, drugiego polecenia brakuje, a <strong>Pokaż w Finderze</strong> pokazuje dowiązanie.</p>
 
 
@@ -335,7 +336,7 @@
 <li><strong>Znajdź/Zamień:</strong> Wyszukiwanie i zamiana tekstu w jednym lub wielu polach.</li>
 <li><strong>Zamień/kopiuj pola:</strong> Zamienić zawartość dwóch pól (np. Wykonawca &#8596; Wykonawca albumu) &ndash; albo przenieść wartość jednego do drugiego <em>jednostronnie</em>. Przycisk podaje przy tym kierunek (np. &laquo;Tytuł &#8594; Komentarz&raquo;), żeby było widać, które pole zostaje nadpisane. Powiązane pola sortowania są prowadzone automatycznie. <strong>Kopiowanie pyta</strong>, bo jest nieodwracalne: cel traci swoją dotychczasową zawartość, a tam, gdzie źródło jest puste, opróżniany jest także cel.</li>
 <li><strong>Dodaj do tytułu:</strong> Dodanie tekstu na początku lub końcu tytułu.</li>
-<li><strong>Data w tytule:</strong> Wstawienie daty modyfikacji pliku do tytułu.</li>
+<li><strong>Data w tytule:</strong> Przeniesienie daty, która już jest w tytule (np. 15.03.2024 lub 20240315), na początek lub koniec tytułu w jednolitej postaci 2024-03-15.</li>
 <li><strong>Podziel:</strong> Podział zawartości pola na separatorze do dwóch pól docelowych (skopiowanie lub wycięcie pola źródłowego). Obsługiwane są również pola liczbowe (nr utworu/płyty/części, rok); wpisy bez liczby są pomijane.</li>
 <li><strong>Rozdziel nazwę i sortowanie:</strong> Rozwiązuje formę sortowania z przecinkiem (np. &laquo;Lennon, John&raquo;) w pozycjach z pustym polem sortowania: oryginalna wartość trafia do pola sortowania, a pole nazwy (Tytuł, Wykonawca, Wykonawca albumu, Album lub Kompozytor) jest odwracane do naturalnej kolejności (&laquo;John Lennon&raquo;). Niejednoznaczne przypadki z wieloma przecinkami nie są początkowo zaznaczone.</li>
 <li><strong>Numery z nazwy pliku:</strong> uzupełnia w plikach audio, które są już w bibliotece, puste numery utworów i płyt na podstawie nazwy pliku i folderu (jak import, zob. <a href="#import">sekcję 3</a>) i zapisuje je w pliku &ndash; z wyjątkiem plików przejętych z opcją <strong>Pozostaw na miejscu</strong>. Odczytywana jest nazwa oryginału; skopiowany plik nosi w bibliotece nazwę nadaną mu przez sCollect &ndash; jeśli numer był tylko w starej nazwie, zaimportuj folder ponownie.</li>
@@ -399,6 +400,11 @@
 <p>sCollect może zapamiętać dla każdego wpisu ostatnio osiągniętą pozycję odtwarzania i następnym razem wznowić od tego miejsca &ndash; jak w audiobooku lub podcaście. To, czy pozycja jest zapamiętywana, określasz <strong>globalnie dla każdego typu mediów</strong> w <strong>Ustawienia &gt; Odtwarzanie/Playlista &gt; Zapamiętaj pozycję odtwarzania</strong> (domyślnie włączone dla wszystkich typów filmowych i wszystkich typów audio oprócz muzyki &ndash; a więc także dla audiobooka, podcastu i nagrania dźwiękowego &ndash;, wyłączone dla muzyki).</p>
 <p>Gdy odtwarzanie wznawia się od zapamiętanej pozycji, na chwilę pojawia się przycisk <strong>&laquo;Od początku&raquo;</strong> &ndash; kliknięcie uruchamia utwór zamiast tego od początku.</p>
 
+<h3 id="lesen">Czytanie książek</h3>
+<p>Dwukrotne kliknięcie książki otwiera ją w <strong>oknie czytania</strong> sCollect &ndash; pliki PDF, EPUB i komiksy w formacie CBZ, także gdy znajdują się w kategorii <em>Różne</em>. To, co właśnie gra, odtwarza się przy tym dalej. Strony przewracasz klawiszami strzałek, strzałkami na dole okna, a w EPUB także kliknięciem w lewy lub prawy margines strony. U góry okna <strong>&laquo;Spis treści&raquo;</strong> otwiera listę rozdziałów; w EPUB pod <strong>&laquo;Wygląd&raquo;</strong> ustawiasz czcionkę (<strong>&laquo;Mniejsza czcionka&raquo;</strong>, <strong>&laquo;Większa czcionka&raquo;</strong>) i <strong>&laquo;Tło&raquo;</strong>: <strong>&laquo;Jasne&raquo;</strong>, <strong>&laquo;Sepia&raquo;</strong> lub <strong>&laquo;Ciemne&raquo;</strong>. Okno zapamiętuje swój rozmiar i położenie; tryb pełnoekranowy włączasz jak w każdym oknie zielonym przyciskiem.</p>
+<p>sCollect zapamiętuje, w którym miejscu jesteś &ndash; w PDF stronę, w EPUB rozdział i miejsce w nim, w komiksach obraz &ndash; i tam ponownie otwiera książkę. Czy miejsce jest zapamiętywane, określasz tak jak w przypadku audiobooków opcją <strong>Zapamiętaj pozycję odtwarzania</strong>; dla książek jest ona od początku włączona. Jeśli doczytasz do ostatniej strony, liczy się to jako odtworzenie, a następnym razem książka zaczyna się od początku. W edytorze miejsce znajdziesz na karcie <strong>Info o pliku</strong> w sekcji <strong>&laquo;Czytanie&raquo;</strong>; <strong>&laquo;Czytaj od początku&raquo;</strong> je resetuje.</p>
+<p>Książki z zabezpieczeniem przed kopiowaniem oraz formaty, których okno czytania nie zna (np. MOBI, AZW lub CBR), sCollect otwiera jak dotąd w domyślnej aplikacji.</p>
+
 <h3>Stałe znaczniki początku i końca</h3>
 <p>W edytorze metadanych możesz ustawić stałe znaczniki na karcie <strong>Info o pliku</strong>, w sekcji <strong>Odtwarzanie</strong>: wpis jest wówczas odtwarzany tylko od <strong>Początku</strong> do <strong>Końca</strong> &ndash; przydatne, aby pominąć czołówkę lub ciszę na końcu. Czasy w formacie <code>MMM:SS</code>, tysięczne po przecinku (np. <code>3:45,500</code>). Przycisk <strong>&laquo;Zastosuj&raquo;</strong> ustawia dane pole na bieżącą pozycję odtwarzania.</p>
 <aside>
@@ -443,7 +449,7 @@
 <h3>Standardowe playlisty</h3>
 <p>Gdy na pasku bocznym wskażesz nagłówek &laquo;Playlisty&raquo;, obok pojawiają się trzy przyciski: <strong>+</strong> dla nowej playlisty, koło zębate dla playlisty inteligentnej i symbol folderu dla folderu. Wpisy trafiają do niej przez przeciągnięcie z listy mediów (drag&amp;drop) lub przez menu kontekstowe &laquo;Dodaj do playlisty&raquo;; &laquo;Usuń tylko z playlisty&raquo; wyjmuje je z niej, nie usuwając ich z biblioteki.</p>
 
-<p>Playlista w kategorii (np. Audio) przyjmuje tylko wpisy z tej kategorii. Do listy mieszanej użyj sekcji &laquo;Playlisty&raquo; na samym dole paska bocznego. Przy usuwaniu playlisty lub folderu sCollect pyta o potwierdzenie; folder zabiera ze sobą swoje playlisty, same wpisy pozostają w bibliotece.</p>
+<p>Playlista w kategorii (np. Audio) przyjmuje tylko wpisy z tej kategorii. Do listy mieszanej użyj sekcji &laquo;Playlisty&raquo; na samym dole paska bocznego. Przy usuwaniu playlisty lub folderu sCollect pyta o potwierdzenie; folder zabiera ze sobą swoje playlisty, same wpisy pozostają w bibliotece. <strong>Edycja &gt; Cofnij</strong> (<kbd>&#8984;Z</kbd>) odzyskuje usuniętą playlistę.</p>
 
 <p>Gdy przeciągniesz pliki z <strong>Findera</strong> na playlistę, są one najpierw importowane &ndash; z oknem dialogowym importu i wykrywaniem duplikatów &ndash; a potem trafiają do listy; zobacz <a href="#import">Importowanie mediów</a> (sekcja 3).</p>
 

@@ -110,7 +110,7 @@
 <h3>Spårlista</h3>
 <ul>
 
-<li><strong>Anpassa kolumner:</strong> Högerklicka på en kolumnrubrik &gt; <em>Anpassa kolumner&hellip;</em> för att välja de synliga kolumnerna. Synlighet, ordning och bredd gäller per medietyp respektive spellista; för ett sCollect-bibliotek tar sCollectPlay kolumnerna därifrån som utgångsläge, och dina ändringar kommer den ihåg på den här Macen.</li>
+<li><strong>Anpassa kolumner:</strong> Högerklicka på en kolumnrubrik &gt; <em>Anpassa kolumner&hellip;</em> för att välja de synliga kolumnerna. Synlighet, ordning och bredd gäller per medietyp respektive spellista; för ett sCollect-bibliotek tar sCollectPlay kolumnerna därifrån som utgångsläge, och dina ändringar kommer den ihåg på den här Macen. Den valfria kolumnen <strong>Sökväg</strong> visar var filen ligger på disken &ndash; för länkade objekt platsen för originalfilen. Om kolumnen är för smal kortas sökvägen av i mitten; hela sökvägen visas när pekaren vilar på den.</li>
 
 
 <li><strong>Sortera:</strong> Klick på en kolumnrubrik sorterar efter den kolumnen; ytterligare ett klick vänder ordningen. Håll ned <strong>Skift</strong> för att lägga till ytterligare en kolumn som sekundär sortering &ndash; aktiva kolumner visar pil och ordningsnummer (t.ex. <code>Album&darr;1</code>, <code>Artist&uarr;2</code>). Med <strong>Alternativ-klick</strong> på en aktiv kolumnrubrik tas kolumnen bort ur sorteringen igen. Högerklick på en kolumnrubrik erbjuder <em>Återställ sortering</em>, så att det åter sorteras enbart efter huvudkolumnen. Varje spellista sorteras för sig; dess kolumn <strong>Nr</strong> &ndash; positionen i spellistan &ndash; återställer den ursprungliga ordningen.</li>
@@ -158,6 +158,11 @@
 
 <h3>Spela upp video</h3>
 <p>Filmer öppnas i ett separat videofönster; när en film är slut fortsätter uppspelningen med nästa spår, förutsatt att <strong>Fortsätt spela vid slutet</strong> är på för dess medietyp. Ljudspår och undertexter kan du växla i menyn <strong>Uppspelning</strong>. Med <kbd>&#8984;&#8963;F</kbd> växlar du till helskärmsläge.</p>
+
+<h3 id="lesen">Läsa böcker</h3>
+<p>Dubbelklicka på en bok för att öppna den i <strong>läsfönstret</strong> i sCollectPlay &ndash; PDF:er, EPUB:er och serier i formatet CBZ. Det som spelas fortsätter att spela. Du bläddrar med piltangenterna, med pilarna längst ned i fönstret och i EPUB:er med ett klick i sidans vänstra eller högra marginal. Högst upp i fönstret öppnar <strong>&laquo;Innehållsförteckning&raquo;</strong> kapitlen; i EPUB:er ställer du under <strong>&laquo;Utseende&raquo;</strong> in texten (<strong>&laquo;Mindre text&raquo;</strong>, <strong>&laquo;Större text&raquo;</strong>) och <strong>&laquo;Bakgrund&raquo;</strong>: <strong>&laquo;Ljus&raquo;</strong>, <strong>&laquo;Sepia&raquo;</strong> eller <strong>&laquo;Mörk&raquo;</strong>. Fönstret kommer ihåg storlek och läge; helskärmsläge når du som i alla fönster med den gröna knappen.</p>
+<p>sCollectPlay kommer ihåg var du är &ndash; i PDF:er sidan, i EPUB:er kapitlet och stället i det, i serier bilden &ndash; och öppnar boken där igen. Biblioteket ändras inte: stället stannar i sCollectPlay. Har sCollect redan sparat ett ställe för en bok börjar sCollectPlay där första gången. Läser du till sista sidan räknas det som en uppspelning, precis som för ett spår som spelats till slutet, och nästa gång börjar boken från början.</p>
+<p>Böcker med kopieringsskydd och format som läsfönstret inte känner till (till exempel MOBI, AZW eller CBR) öppnar sCollectPlay som tidigare i standardappen.</p>
 
 <h3>Extern uppspelning</h3>
 <p>Vissa format stöds inte direkt av macOS respektive AVFoundation. sCollectPlay upptäcker det och öppnar dessa filer automatiskt i en extern spelare:</p>
@@ -215,7 +220,7 @@
 <li><strong>Skapa:</strong> Plustecknet bredvid <em>Mina spellistor</em> erbjuder <em>Ny spellista&hellip;</em> och <em>Ny smart spellista&hellip;</em>.</li>
 <li><strong>Fylla på:</strong> <em>Lägg till i spellista</em> i spårlistans kontextmeny lägger till de markerade spåren i en spellista eller skapar en ny; i en egen spellista tar <em>Ta bort från spellista</em> bort dem igen.</li>
 <li><strong>Smarta spellistor</strong> sätter ihop sig själva efter regler; <em>Redigera</em> i kontextmenyn ändrar reglerna.</li>
-<li><strong>Byta namn, radera, skicka till Apple Music, exportera för VLC:</strong> via spellistans kontextmeny.</li>
+<li><strong>Byta namn, radera, skicka till Apple Music, exportera för VLC:</strong> via spellistans kontextmeny. <strong>Redigera &gt; Ångra</strong> (<kbd>&#8984;Z</kbd>) hämtar tillbaka en raderad spellista.</li>
 </ul>
 <p>Egna spellistor sparar sCollectPlay på den här Macen, aldrig i biblioteket eller i XML-filen; spåren i dem hittar den igen via filsökvägen, även efter en ny skanning.</p>
 

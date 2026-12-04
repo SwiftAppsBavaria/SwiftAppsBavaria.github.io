@@ -110,7 +110,7 @@
 <h3>Trackliste</h3>
 <ul>
 
-<li><strong>Spalten anpassen:</strong> Rechtsklick auf einen Spaltenkopf &gt; <em>Spalten anpassen&hellip;</em> wählt die sichtbaren Spalten. Sichtbarkeit, Reihenfolge und Breiten gelten je Medientyp bzw. Playlist; bei einer sCollect-Mediathek übernimmt sCollectPlay die Spalten von dort als Ausgangswert, deine Änderungen merkt es sich auf diesem Mac.</li>
+<li><strong>Spalten anpassen:</strong> Rechtsklick auf einen Spaltenkopf &gt; <em>Spalten anpassen&hellip;</em> wählt die sichtbaren Spalten. Sichtbarkeit, Reihenfolge und Breiten gelten je Medientyp bzw. Playlist; bei einer sCollect-Mediathek übernimmt sCollectPlay die Spalten von dort als Ausgangswert, deine Änderungen merkt es sich auf diesem Mac. Die einblendbare Spalte <strong>Pfad</strong> zeigt, wo die Datei auf dem Datenträger liegt &ndash; bei verknüpften Objekten den Ort der Originaldatei. Ist die Spalte zu schmal, wird der Pfad in der Mitte gekürzt; der vollständige Pfad erscheint, sobald der Mauszeiger darauf ruht.</li>
 
 
 <li><strong>Sortieren:</strong> Klick auf einen Spaltenkopf sortiert nach dieser Spalte; erneutes Klicken kehrt die Reihenfolge um. Halte die <strong>Umschalttaste</strong> gedrückt, um eine weitere Spalte als Sekundär-Sortierung hinzuzufügen &ndash; aktive Spalten zeigen Pfeil und Reihenfolge-Nummer (z.B. <code>Album&darr;1</code>, <code>Künstler&uarr;2</code>). Mit <strong>Alt-Klick</strong> (Option) auf einen aktiven Spaltenkopf wird diese Spalte wieder aus der Sortierung entfernt. Rechtsklick auf einen Spaltenkopf bietet <em>Sortierung zurücksetzen</em>, um wieder nur nach der Hauptspalte zu sortieren. Jede Playlist sortiert für sich; ihre Spalte <strong>Nr.</strong> &ndash; die Position in der Playlist &ndash; führt zur ursprünglichen Reihenfolge zurück.</li>
@@ -158,6 +158,11 @@
 
 <h3>Video abspielen</h3>
 <p>Filme werden in einem separaten Videofenster geöffnet; am Ende eines Films geht es mit dem nächsten Titel weiter, sofern <strong>Am Ende weiterspielen</strong> für seinen Medientyp eingeschaltet ist. Tonspuren und Untertitel kannst du im Menü <strong>Wiedergabe</strong> umschalten. Mit <kbd>&#8984;&#8963;F</kbd> wechselst du in den Vollbildmodus.</p>
+
+<h3 id="lesen">Bücher lesen</h3>
+<p>Ein Doppelklick auf ein Buch öffnet es im <strong>Lesefenster</strong> von sCollectPlay &ndash; PDFs, EPUBs und Comics im Format CBZ. Was gerade spielt, läuft dabei weiter. Blättern kannst du mit den Pfeiltasten, mit den Pfeilen unten im Fenster und bei EPUBs mit einem Klick in den linken oder rechten Rand der Seite. Oben im Fenster öffnet <strong>&laquo;Inhaltsverzeichnis&raquo;</strong> die Kapitel; bei EPUBs stellst du unter <strong>&laquo;Darstellung&raquo;</strong> die Schrift (<strong>&laquo;Schrift kleiner&raquo;</strong>, <strong>&laquo;Schrift größer&raquo;</strong>) und den <strong>&laquo;Hintergrund&raquo;</strong> ein: <strong>&laquo;Hell&raquo;</strong>, <strong>&laquo;Sepia&raquo;</strong> oder <strong>&laquo;Dunkel&raquo;</strong>. Das Fenster merkt sich Größe und Lage; Vollbild geht wie bei jedem Fenster über den grünen Knopf.</p>
+<p>sCollectPlay merkt sich, wo du stehst &ndash; bei PDFs die Seite, bei EPUBs das Kapitel und die Stelle darin, bei Comics das Bild &ndash; und öffnet das Buch dort wieder. An der Mediathek ändert es dabei nichts: Die Stelle bleibt in sCollectPlay. Hat sCollect für ein Buch schon eine Stelle gemerkt, beginnt sCollectPlay beim ersten Öffnen dort. Liest du bis zur letzten Seite, zählt das als Wiedergabe wie bei einem Titel, der zu Ende gespielt ist, und beim nächsten Mal beginnt das Buch vorne.</p>
+<p>Bücher mit Kopierschutz und Formate, die das Lesefenster nicht kennt (etwa MOBI, AZW oder CBR), öffnet sCollectPlay wie bisher im Standardprogramm.</p>
 
 <h3>Externe Wiedergabe</h3>
 <p>Einige Formate werden von macOS bzw. AVFoundation nicht direkt unterstützt. sCollectPlay erkennt das und öffnet diese Dateien automatisch in einem externen Player:</p>
@@ -215,7 +220,7 @@
 <li><strong>Anlegen:</strong> Das Plus neben <em>Meine Playlists</em> bietet <em>Neue Playlist&hellip;</em> und <em>Neue intelligente Playlist&hellip;</em>.</li>
 <li><strong>Füllen:</strong> <em>Zur Playlist hinzufügen</em> im Kontextmenü der Trackliste fügt die markierten Titel einer Playlist hinzu oder legt eine neue an; in einer eigenen Playlist nimmt <em>Aus Playlist entfernen</em> sie wieder heraus.</li>
 <li><strong>Intelligente Playlists</strong> stellen sich nach Regeln selbst zusammen; <em>Bearbeiten</em> im Kontextmenü ändert die Regeln.</li>
-<li><strong>Umbenennen, löschen, an Apple Music senden, für VLC exportieren:</strong> über das Kontextmenü der Playlist.</li>
+<li><strong>Umbenennen, löschen, an Apple Music senden, für VLC exportieren:</strong> über das Kontextmenü der Playlist. <strong>Bearbeiten &gt; Widerrufen</strong> (<kbd>&#8984;Z</kbd>) holt eine gelöschte Playlist zurück.</li>
 </ul>
 <p>Eigene Playlists speichert sCollectPlay auf diesem Mac, nie in der Mediathek oder der XML; ihre Titel findet es über den Dateipfad wieder, auch nach einem neuen Scan.</p>
 
@@ -250,7 +255,7 @@
 <h2 id="delete">6. Mediendateien löschen</h2>
 
 <p>Im Track-Kontextmenü findest du den Eintrag <strong>Mediendatei löschen</strong>. Standardmäßig erscheint vorher ein Bestätigungsdialog (kann in den Einstellungen abgeschaltet werden). Die Datei wird in den Papierkorb verschoben und der Eintrag aus der Mediathek entfernt.</p>
-<p>Mit <strong>Bearbeiten &gt; Rückgängig</strong> (<kbd>&#8984;Z</kbd>) holst du die Datei aus dem Papierkorb zurück, samt ihrem Eintrag; <strong>Bearbeiten &gt; Wiederholen</strong> (<kbd>&#8679;&#8984;Z</kbd>) löscht sie erneut.</p>
+<p>Mit <strong>Bearbeiten &gt; Widerrufen</strong> (<kbd>&#8984;Z</kbd>) holst du die Datei aus dem Papierkorb zurück, samt ihrem Eintrag; <strong>Bearbeiten &gt; Wiederholen</strong> (<kbd>&#8679;&#8984;Z</kbd>) löscht sie erneut.</p>
 
 <aside>
 <strong>Netzwerk-Freigaben:</strong> SMB- oder NFS-Freigaben haben in der Regel keinen Papierkorb. sCollectPlay erkennt das und fragt vor dem Löschen explizit nach &ndash; die Datei wird endgültig entfernt und kann nicht wiederhergestellt werden. Du kannst den Vorgang abbrechen; in dem Fall bleiben Eintrag und Datei unverändert.
@@ -313,7 +318,7 @@
 <tr><td><kbd>&#8984;&#8679;O</kbd></td><td>sCollect-Mediathek wählen&hellip;</td></tr>
 <tr><td><kbd>&#8984;R</kbd></td><td>Gescannte Ordner aktualisieren</td></tr>
 <tr><td><kbd>&#8984;Q</kbd></td><td>sCollectPlay beenden</td></tr>
-<tr><td><kbd>&#8984;Z</kbd></td><td>Rückgängig (etwa eine gelöschte Datei zurückholen)</td></tr>
+<tr><td><kbd>&#8984;Z</kbd></td><td>Widerrufen (etwa eine gelöschte Datei zurückholen)</td></tr>
 <tr><td><kbd>&#8679;&#8984;Z</kbd></td><td>Wiederholen</td></tr>
 <tr><td><kbd>&#8984;/</kbd></td><td>sCollectPlay Hilfe</td></tr>
 </table>

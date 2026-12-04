@@ -79,7 +79,7 @@
 <p>Zaten bir sCollect kitaplığınız varsa (örneğin harici bir diskte), <strong>Dosya &gt; Başka bir kitaplık seç&hellip;</strong> öğesini seçin ve kitaplığın ana klasörüne gidin (<code>.scollect</code> paketinin bulunduğu klasör). Alternatif olarak <code>.scollect</code> paketine Finder’da çift tıklayabilirsiniz; sCollect o zaman gerekirse çevreleyen klasörü sorar, böylece kapak görselleri ve ortam dosyaları da kullanılabilir olur.</p>
 
 <aside>
-<strong>İpucu:</strong> Birden fazla kitaplığa sahip olabilir ve <strong>Dosya &gt; Başka bir kitaplık seç&hellip;</strong> ile aralarında geçiş yapabilirsiniz. Son kullanılan kitaplıklar alt menüde görünür. Geçiş sırasında, devam eden bir eşzamanlama veya dosya düzenleme işlemi önce düzgün biçimde tamamlanır.
+<strong>İpucu:</strong> Birden fazla kitaplığa sahip olabilir ve <strong>Dosya &gt; Başka bir kitaplık seç&hellip;</strong> ile aralarında geçiş yapabilirsiniz. Son kullanılan kitaplıklar <strong>Dosya &gt; Son Kullanılanı Aç</strong> altında yer alır. Bağlı olmayan bir sürücüdeki kitaplık soluk gösterilir; <strong>Menüyü Boşalt</strong> listeyi boşaltır. Geçiş sırasında, devam eden bir eşzamanlama veya dosya düzenleme işlemi önce düzgün biçimde tamamlanır.
 </aside>
 
 <aside>
@@ -255,6 +255,7 @@
 
 <h3>Bağlantılı nesneleri tanıma</h3>
 <p>İsteğe bağlı <strong>Bağlantılı</strong> sütunu &ndash; başlığında zincir simgesi bulunur &ndash; dosyası ortam klasörlerinin dışında bulunan nesneleri bir onay işaretiyle gösterir. Bunlar <strong>Yerinde Bırak</strong> seçeneğiyle içe aktarılan dosyalardır: sCollect yalnızca konumlarını hatırlar. Onay işareti yoksa dosya, ortam kitaplığının bir ortam klasöründedir. İçe aktarma modu her aktarımdan önce değiştirilebildiği için bir kitaplık çoğu zaman her ikisini de içerir. Sütun başlığına tıklamak listeyi buna göre sıralar ve tüm bağlantılı nesneleri bir araya getirir. Onay işareti yalnızca göstergedir &ndash; tıklanamaz, çünkü değiştirmek dosyayı taşımak anlamına gelir.</p>
+<p>İsteğe bağlı <strong>Yol</strong> sütunu dosyanın diskte nerede bulunduğunu gösterir &ndash; bağlantılı öğelerde özgün dosyanın konumunu. Sütun çok darsa yol ortadan kısaltılır; imleç üzerinde durduğunda yolun tamamı görünür.</p>
 <p>Bağlantılı bir nesnenin bağlamsal menüsünde iki Finder öğesi bulunur: <strong>Finder’da Göster</strong> özgün dosyaya kendi konumunda, <strong>Bağlantıyı Finder’da Göster</strong> ise sCollect&rsquo;in onun için ortam klasöründe oluşturduğu bağlantıya götürür. Özgün dosya artık yoksa ikinci öğe listede yer almaz ve <strong>Finder’da Göster</strong> bağlantıyı gösterir.</p>
 
 
@@ -335,7 +336,7 @@
 <li><strong>Bul/Değiştir:</strong> Bir veya birden fazla alanda metin arama ve değiştirme.</li>
 <li><strong>Alanların yerini değiştir/kopyala:</strong> İki alanın içeriğini yer değiştirmek (örn. Sanatçı &#8596; Albüm sanatçısı) &ndash; ya da birinin değerini <em>tek yönlü</em> olarak diğerine aktarmak. Düğme bu sırada yönü adlandırır (örn. &laquo;Başlık &#8594; Yorum&raquo;), böylece hangi alanın üzerine yazıldığı görünür. İlgili sıralama alanları otomatik olarak birlikte götürülür. <strong>Kopyalama önce sorar</strong>, çünkü geri alınamaz: hedef mevcut içeriğini kaybeder ve kaynağın boş olduğu yerde hedef de boşaltılır.</li>
 <li><strong>Başlığa ekle:</strong> Başlığın başına veya sonuna metin ekleme.</li>
-<li><strong>Tarihi başlığa:</strong> Dosya değiştirilme tarihini başlığa aktarma.</li>
+<li><strong>Tarihi başlığa:</strong> Başlıkta zaten bulunan bir tarihi (ör. 15.03.2024 veya 20240315) tek tip 2024-03-15 biçiminde başlığın başına veya sonuna taşıma.</li>
 <li><strong>Böl:</strong> Bir alanın içeriğini bir ayırıcıda iki hedef alana bölme (kaynak alanı kopyalama veya kesme). Sayısal alanlar (parça/disk/bölüm no., yıl) da desteklenir; sayı içermeyen girişler atlanır.</li>
 <li><strong>Adı ve sıralamayı ayır:</strong> Sıralama alanı boş olan girişlerde virgüllü sıralama biçimini (örn. &laquo;Lennon, John&raquo;) çözer: özgün değer sıralama alanına geçer ve ad alanı (Başlık, Sanatçı, Albüm sanatçısı, Albüm veya Besteci) doğal düzene çevrilir (&laquo;John Lennon&raquo;). Birden çok virgül içeren belirsiz durumlar başlangıçta işaretlenmez.</li>
 <li><strong>Dosya adından numaralar:</strong> kitaplıkta zaten bulunan ses dosyalarında boş parça ve disk numaralarını dosya ve klasör adından doldurur (içe aktarma gibi, bkz. <a href="#import">3. bölüm</a>) ve dosyaya yazar &ndash; <strong>Yerinde Bırak</strong> ile alınan dosyalar hariç. Özgün dosyanın adı okunur; kopyalanmış bir dosya kitaplıkta sCollect'in ona verdiği adı taşır &ndash; numara yalnızca eski adda geçiyorsa klasörü yeniden içe aktarın.</li>
@@ -398,6 +399,11 @@
 <p>sCollect her öğe için en son ulaşılan oynatma konumunu hatırlayabilir ve bir dahaki sefere oradan devam edebilir &ndash; bir sesli kitap veya Podcast gibi. Bir konumun hatırlanıp hatırlanmayacağını <strong>her ortam türü için genel olarak</strong> <strong>Ayarlar &gt; Oynatma/Çalma &gt; Oynatma konumunu hatırla</strong> altında belirlersiniz (varsayılan olarak tüm film türleri ve müzik dışındaki tüm ses türleri için açık &ndash; yani sesli kitap, Podcast ve ses kaydı için de &ndash;, müzik için kapalı).</p>
 <p>Hatırlanan bir konumdan devam edildiğinde kısa süreliğine <strong>&laquo;Baştan&raquo;</strong> düğmesi görünür &ndash; tıklandığında parça bunun yerine baştan başlar.</p>
 
+<h3 id="lesen">Kitap okuma</h3>
+<p>Bir kitaba çift tıklamak onu sCollect&rsquo;in <strong>okuma penceresinde</strong> açar &ndash; PDF&rsquo;ler, EPUB&rsquo;lar ve CBZ biçimindeki çizgi romanlar, Çeşitli altında olsalar bile. O sırada çalan şey çalmaya devam eder. Sayfaları ok tuşlarıyla, pencerenin altındaki oklarla ve EPUB&rsquo;larda sayfanın sol veya sağ kenarına tıklayarak çevirebilirsiniz. Pencerenin üstündeki <strong>&laquo;İçindekiler&raquo;</strong> bölümleri açar; EPUB&rsquo;larda <strong>&laquo;Görünüm&raquo;</strong> altında yazıyı (<strong>&laquo;Yazıyı Küçült&raquo;</strong>, <strong>&laquo;Yazıyı Büyüt&raquo;</strong>) ve <strong>&laquo;Arka Plan&raquo;</strong> rengini ayarlarsınız: <strong>&laquo;Açık&raquo;</strong>, <strong>&laquo;Sepya&raquo;</strong> veya <strong>&laquo;Koyu&raquo;</strong>. Pencere boyutunu ve konumunu hatırlar; tam ekran, her pencerede olduğu gibi yeşil düğmeyle açılır.</p>
+<p>sCollect nerede kaldığınızı hatırlar &ndash; PDF&rsquo;lerde sayfayı, EPUB&rsquo;larda bölümü ve içindeki yeri, çizgi romanlarda resmi &ndash; ve kitabı orada yeniden açar. Yerin hatırlanıp hatırlanmayacağını sesli kitaplarda olduğu gibi <strong>Oynatma konumunu hatırla</strong> ile belirlersiniz; kitaplar için bu baştan açıktır. Son sayfaya kadar okursanız bu bir çalma sayılır ve kitap bir dahaki sefere baştan başlar. Düzenleyicide yer, <strong>Dosya bilgisi</strong> sekmesinde <strong>&laquo;Okuma&raquo;</strong> altında görünür; <strong>&laquo;Baştan Oku&raquo;</strong> onu sıfırlar.</p>
+<p>Kopya korumalı kitapları ve okuma penceresinin tanımadığı biçimleri (örneğin MOBI, AZW veya CBR) sCollect eskisi gibi varsayılan uygulamada açar.</p>
+
 <h3>Sabit başlangıç ve bitiş işaretleri</h3>
 <p>Üst veri düzenleyicide <strong>Dosya bilgisi</strong> sekmesindeki <strong>Oynatma</strong> bölümünde sabit işaretler koyabilirsiniz: Öğe o zaman yalnızca <strong>Başlangıç</strong> ile <strong>Bitiş</strong> arasında çalınır &ndash; bir açılış jeneriğini veya sondaki sessizliği atlamak için pratiktir. Zamanlar <code>MMM:SS</code> biçiminde, virgülden sonra binde birler (örneğin <code>3:45,500</code>). <strong>&laquo;Uygula&raquo;</strong> düğmesi ilgili alanı geçerli oynatma konumuna ayarlar.</p>
 <aside>
@@ -442,7 +448,7 @@
 <h3>Standart çalma listeleri</h3>
 <p>Kenar çubuğunda &laquo;Çalma Listeleri&raquo; başlığının üzerine geldiğinizde yanında üç düğme belirir: yeni bir çalma listesi için <strong>+</strong>, akıllı bir çalma listesi için dişli simgesi ve bir klasör için klasör simgesi. Öğeleri ortam listesinden sürükleyip bırakarak veya bağlam menüsündeki &laquo;Çalma listesine ekle&raquo; ile ekleyebilirsiniz; &laquo;Yalnızca çalma listesinden kaldır&raquo; onları kitaplıktan silmeden yeniden çıkarır.</p>
 
-<p>Bir kategorinin (örneğin Ses) altındaki çalma listesi yalnızca o kategoriye ait öğeleri kabul eder. Karışık bir liste için kenar çubuğunun en altındaki &laquo;Çalma Listeleri&raquo; bölümünü kullanın. Bir çalma listesini veya klasörü silerken sCollect onay ister; bir klasör içindeki çalma listelerini de birlikte siler, öğelerin kendisi ise kitaplıkta kalır.</p>
+<p>Bir kategorinin (örneğin Ses) altındaki çalma listesi yalnızca o kategoriye ait öğeleri kabul eder. Karışık bir liste için kenar çubuğunun en altındaki &laquo;Çalma Listeleri&raquo; bölümünü kullanın. Bir çalma listesini veya klasörü silerken sCollect onay ister; bir klasör içindeki çalma listelerini de birlikte siler, öğelerin kendisi ise kitaplıkta kalır. <strong>Düzen &gt; Geri Al</strong> (<kbd>&#8984;Z</kbd>) silinen bir çalma listesini geri getirir.</p>
 
 <p>Dosyaları <strong>Finder</strong>'dan bir çalma listesinin üzerine sürüklerseniz, önce içe aktarılırlar &ndash; içe aktarma iletişim kutusu ve yineleme algılamasıyla &ndash; ve ancak sonra listeye girerler; bkz. <a href="#import">Ortam içe aktarma</a> (bölüm 3).</p>
 

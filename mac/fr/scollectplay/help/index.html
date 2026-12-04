@@ -110,7 +110,7 @@
 <h3>Liste des médias</h3>
 <ul>
 
-<li><strong>Personnaliser les colonnes :</strong> Un clic droit sur un en-tête de colonne &gt; <em>Personnaliser les colonnes&hellip;</em> permet de choisir les colonnes visibles. La visibilité, l&rsquo;ordre et la largeur des colonnes valent pour chaque type de média ou playlist ; avec une bibliothèque sCollect, sCollectPlay en reprend les colonnes comme point de départ et mémorise vos modifications sur ce Mac.</li>
+<li><strong>Personnaliser les colonnes :</strong> Un clic droit sur un en-tête de colonne &gt; <em>Personnaliser les colonnes&hellip;</em> permet de choisir les colonnes visibles. La visibilité, l&rsquo;ordre et la largeur des colonnes valent pour chaque type de média ou playlist ; avec une bibliothèque sCollect, sCollectPlay en reprend les colonnes comme point de départ et mémorise vos modifications sur ce Mac. La colonne facultative <strong>Chemin</strong> indique où le fichier se trouve sur le disque &ndash; pour les éléments liés, l’emplacement du fichier d’origine. Si la colonne est trop étroite, le chemin est raccourci au milieu ; le chemin complet s’affiche lorsque le pointeur reste dessus.</li>
 
 
 <li><strong>Trier :</strong> Un clic sur un en-tête de colonne trie selon cette colonne ; un nouveau clic inverse l&rsquo;ordre. Maintenez la touche <strong>Majuscule</strong> pour ajouter une autre colonne comme tri secondaire &ndash; les colonnes actives affichent une flèche et un numéro d'ordre (par ex. <code>Album&darr;1</code>, <code>Artiste&uarr;2</code>). Un <strong>Option-clic</strong> sur un en-tête actif retire cette colonne du tri. Un clic droit sur un en-tête propose <em>Réinitialiser le tri</em>, pour ne trier de nouveau que selon la colonne principale. Chaque playlist se trie indépendamment ; sa colonne <strong>N°</strong> &ndash; la position dans la playlist &ndash; rétablit l&rsquo;ordre d&rsquo;origine.</li>
@@ -158,6 +158,11 @@
 
 <h3>Lecture vidéo</h3>
 <p>Les films s&rsquo;ouvrent dans une fenêtre vidéo séparée ; à la fin d&rsquo;un film, la lecture se poursuit avec le titre suivant, à condition que <strong>Poursuivre la lecture à la fin</strong> soit activé pour son type de médias. Vous pouvez changer de piste audio et de sous-titres dans le menu <strong>Lecture</strong>. Avec <kbd>&#8984;&#8963;F</kbd>, vous passez en mode plein écran.</p>
+
+<h3 id="lesen">Lire des livres</h3>
+<p>Un double-clic sur un livre l&rsquo;ouvre dans la <strong>fenêtre de lecture</strong> de sCollectPlay &ndash; PDF, EPUB et bandes dessinées au format CBZ. Ce qui est en cours de lecture continue de jouer. Vous tournez les pages avec les touches fléchées, avec les flèches en bas de la fenêtre et, pour les EPUB, en cliquant dans la marge gauche ou droite de la page. En haut de la fenêtre, <strong>&laquo; Table des matières &raquo;</strong> ouvre les chapitres ; pour les EPUB, vous réglez sous <strong>&laquo; Apparence &raquo;</strong> la taille du texte (<strong>&laquo; Texte plus petit &raquo;</strong>, <strong>&laquo; Texte plus grand &raquo;</strong>) et le fond sous <strong>&laquo; Arrière-plan &raquo;</strong> : <strong>&laquo; Clair &raquo;</strong>, <strong>&laquo; Sépia &raquo;</strong> ou <strong>&laquo; Sombre &raquo;</strong>. La fenêtre mémorise sa taille et sa position ; comme pour toute fenêtre, le bouton vert la passe en plein écran.</p>
+<p>sCollectPlay mémorise où vous en êtes &ndash; la page pour les PDF, le chapitre et la position dans celui-ci pour les EPUB, l&rsquo;image pour les bandes dessinées &ndash; et rouvre le livre à cet endroit. Il ne modifie rien dans la bibliothèque : la position reste dans sCollectPlay. Si sCollect a déjà mémorisé une position pour un livre, sCollectPlay commence à cet endroit à la première ouverture. Si vous lisez jusqu&rsquo;à la dernière page, cela compte comme une lecture, comme pour un titre lu jusqu&rsquo;au bout, et la fois suivante le livre recommence au début.</p>
+<p>Les livres protégés contre la copie et les formats que la fenêtre de lecture ne connaît pas (par ex. MOBI, AZW ou CBR) sont ouverts par sCollectPlay, comme auparavant, dans l&rsquo;application par défaut.</p>
 
 <h3>Lecture externe</h3>
 <p>Certains formats ne sont pas pris en charge directement par macOS ou AVFoundation. sCollectPlay le détecte et ouvre ces fichiers automatiquement dans un lecteur externe :</p>
@@ -215,7 +220,7 @@
 <li><strong>Créer :</strong> Le bouton plus à côté de <em>Mes playlists</em> propose <em>Nouvelle playlist&hellip;</em> et <em>Nouvelle playlist intelligente&hellip;</em>.</li>
 <li><strong>Remplir :</strong> <em>Ajouter à la playlist</em> dans le menu contextuel de la liste des médias ajoute les titres sélectionnés à une playlist ou en crée une nouvelle ; dans l&rsquo;une de vos playlists, <em>Retirer de la playlist</em> les en retire.</li>
 <li><strong>Les playlists intelligentes</strong> se composent d&rsquo;elles-mêmes selon des règles ; <em>Éditer</em> dans le menu contextuel modifie les règles.</li>
-<li><strong>Renommer, supprimer, envoyer à Apple Music, exporter pour VLC :</strong> via le menu contextuel de la playlist.</li>
+<li><strong>Renommer, supprimer, envoyer à Apple Music, exporter pour VLC :</strong> via le menu contextuel de la playlist. <strong>Édition &gt; Annuler</strong> (<kbd>&#8984;Z</kbd>) récupère une playlist supprimée.</li>
 </ul>
 <p>sCollectPlay enregistre vos propres playlists sur ce Mac, jamais dans la bibliothèque ni dans le XML ; il retrouve leurs titres grâce au chemin du fichier, même après un nouveau scan.</p>
 

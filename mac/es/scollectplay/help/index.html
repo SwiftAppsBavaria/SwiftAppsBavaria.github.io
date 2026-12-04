@@ -110,7 +110,7 @@
 <h3>Lista de pistas</h3>
 <ul>
 
-<li><strong>Personalizar columnas:</strong> Clic derecho en un encabezado de columna &gt; <em>Personalizar columnas&hellip;</em> elige las columnas visibles. La visibilidad, el orden y el ancho se aplican por tipo de medios o playlist; con una biblioteca de sCollect, sCollectPlay toma de ella las columnas como punto de partida y recuerda tus cambios en este Mac.</li>
+<li><strong>Personalizar columnas:</strong> Clic derecho en un encabezado de columna &gt; <em>Personalizar columnas&hellip;</em> elige las columnas visibles. La visibilidad, el orden y el ancho se aplican por tipo de medios o playlist; con una biblioteca de sCollect, sCollectPlay toma de ella las columnas como punto de partida y recuerda tus cambios en este Mac. La columna opcional <strong>Ruta</strong> muestra dónde está guardado el archivo en el disco &ndash; en los ítems vinculados, la ubicación del archivo original. Si la columna es demasiado estrecha, la ruta se acorta por el medio; la ruta completa aparece al dejar el puntero sobre ella.</li>
 
 
 <li><strong>Ordenar:</strong> Haz clic en un encabezado de columna para ordenar por esa columna; al volver a hacer clic se invierte el orden. Mantén pulsada la tecla <strong>Mayúsculas</strong> para añadir otra columna como orden secundario &ndash; las columnas activas muestran una flecha y un número de orden (por ej. <code>Álbum&darr;1</code>, <code>Artista&uarr;2</code>). Con <strong>Opción-clic</strong> en una cabecera activa, esa columna se quita de nuevo del orden. Al hacer clic derecho en una cabecera se ofrece <em>Restablecer orden</em>, para ordenar de nuevo solo por la columna principal. Cada playlist se ordena por separado; su columna <strong>N.º</strong> &ndash; la posición en la playlist &ndash; vuelve al orden original.</li>
@@ -158,6 +158,11 @@
 
 <h3>Reproducir vídeo</h3>
 <p>Las películas se abren en una ventana de vídeo separada; al terminar una película, la reproducción continúa con la pista siguiente, siempre que <strong>Seguir reproduciendo al final</strong> esté activado para su tipo de medios. Puedes cambiar las pistas de audio y los subtítulos en el menú <strong>Reproducción</strong>. Con <kbd>&#8984;&#8963;F</kbd> pasas al modo de pantalla completa.</p>
+
+<h3 id="lesen">Leer libros</h3>
+<p>Un doble clic en un libro lo abre en la <strong>ventana de lectura</strong> de sCollectPlay &ndash; PDF, EPUB y cómics en formato CBZ. Lo que se está reproduciendo sigue sonando. Puedes pasar páginas con las teclas de flecha, con las flechas de la parte inferior de la ventana y, en los EPUB, con un clic en el margen izquierdo o derecho de la página. Arriba en la ventana, <strong>&laquo;Índice&raquo;</strong> abre los capítulos; en los EPUB, en <strong>&laquo;Apariencia&raquo;</strong> ajustas el texto (<strong>&laquo;Texto más pequeño&raquo;</strong>, <strong>&laquo;Texto más grande&raquo;</strong>) y el <strong>&laquo;Fondo&raquo;</strong>: <strong>&laquo;Claro&raquo;</strong>, <strong>&laquo;Sepia&raquo;</strong> u <strong>&laquo;Oscuro&raquo;</strong>. La ventana recuerda su tamaño y su posición; la pantalla completa funciona como en cualquier ventana, con el botón verde.</p>
+<p>sCollectPlay recuerda dónde te quedaste &ndash; en los PDF la página, en los EPUB el capítulo y el punto dentro de él, en los cómics la imagen &ndash; y vuelve a abrir el libro ahí. En la biblioteca no cambia nada: el punto se queda en sCollectPlay. Si sCollect ya ha recordado un punto para un libro, sCollectPlay empieza ahí la primera vez que lo abres. Si lees hasta la última página, cuenta como una reproducción, igual que una pista reproducida hasta el final, y la próxima vez el libro empieza desde el principio.</p>
+<p>Los libros con protección anticopia y los formatos que la ventana de lectura no conoce (como MOBI, AZW o CBR) sCollectPlay los sigue abriendo en la aplicación predeterminada.</p>
 
 <h3>Reproducción externa</h3>
 <p>Algunos formatos no son compatibles directamente con macOS o AVFoundation. sCollectPlay lo detecta y abre estos archivos automáticamente en un reproductor externo:</p>
@@ -215,7 +220,7 @@
 <li><strong>Crear:</strong> El botón más junto a <em>Mis playlists</em> ofrece <em>Nueva playlist&hellip;</em> y <em>Nueva playlist inteligente&hellip;</em>.</li>
 <li><strong>Llenar:</strong> <em>Añadir a playlist</em> en el menú contextual de la lista de pistas añade las pistas marcadas a una playlist o crea una nueva; en una playlist propia, <em>Eliminar de la playlist</em> las vuelve a quitar.</li>
 <li><strong>Las playlists inteligentes</strong> se componen solas según reglas; <em>Editar</em> en el menú contextual cambia las reglas.</li>
-<li><strong>Renombrar, eliminar, enviar a Apple Music, exportar para VLC:</strong> desde el menú contextual de la playlist.</li>
+<li><strong>Renombrar, eliminar, enviar a Apple Music, exportar para VLC:</strong> desde el menú contextual de la playlist. <strong>Edición &gt; Deshacer</strong> (<kbd>&#8984;Z</kbd>) recupera una playlist eliminada.</li>
 </ul>
 <p>sCollectPlay guarda las playlists propias en este Mac, nunca en la biblioteca ni en el XML; encuentra sus pistas por la ruta del archivo, incluso después de un nuevo escaneo.</p>
 

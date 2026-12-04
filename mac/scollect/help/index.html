@@ -79,7 +79,7 @@
 <p>If you already have a sCollect library (e.g. on an external drive), choose <strong>File &gt; Choose Another Library&hellip;</strong> and navigate to the library&rsquo;s main folder (the folder that contains the <code>.scollect</code> bundle). Alternatively, double-click the <code>.scollect</code> bundle in the Finder; sCollect will then ask for the enclosing folder if needed, so that artwork and media files can also be read.</p>
 
 <aside>
-<strong>Tip:</strong> You can have multiple libraries and switch between them via <strong>File &gt; Choose Another Library&hellip;</strong>. Recently used libraries appear in the submenu. When switching, any ongoing synchronization or file organization is completed cleanly first.
+<strong>Tip:</strong> You can have multiple libraries and switch between them via <strong>File &gt; Choose Another Library&hellip;</strong>. Recently used libraries are listed under <strong>File &gt; Open Recent</strong>. A library on a drive that isn&rsquo;t connected is shown dimmed; <strong>Clear Menu</strong> empties the list. When switching, any ongoing synchronization or file organization is completed cleanly first.
 </aside>
 
 <aside>
@@ -255,6 +255,7 @@
 
 <h3>Spotting linked items</h3>
 <p>The optional <strong>Linked</strong> column &ndash; its header shows a chain symbol &ndash; marks with a checkmark every item whose file lies outside the media folders. Those are the files taken in with <strong>Leave in Place</strong>: sCollect only remembers where they are. Without a checkmark the file sits in one of the library's media folders. Since the import mode can be changed before every import, a library often contains both. Clicking the column header sorts by it and gathers all linked items together. The checkmark is display only &ndash; it cannot be clicked, because switching would mean moving the file.</p>
+<p>The optional <strong>Path</strong> column shows where the file is stored on disk &ndash; for linked items, the location of the original file. If the column is too narrow, the path is shortened in the middle; the full path appears when the pointer rests on it.</p>
 <p>The context menu of a linked item has two Finder entries: <strong>Show in Finder</strong> takes you to the original file in its own location, <strong>Show link in Finder</strong> to the link sCollect created for it in the media folder. If the original file is gone, the second entry is missing and <strong>Show in Finder</strong> shows the link.</p>
 
 
@@ -336,7 +337,7 @@
 <li><strong>Find/Replace:</strong> Search and replace text in one or more fields.</li>
 <li><strong>Swap/Copy Fields:</strong> Swap the contents of two fields (e.g. Artist &#8596; Album Artist) &ndash; or take the value of one field <em>one-way</em> into the other. The button names the direction (e.g. &laquo;Title &#8594; Comment&raquo;) so it is visible which field gets overwritten. Associated sort fields are carried along automatically. <strong>Copying asks first</strong>, because it cannot be undone: the target loses its previous content, and where the source is empty the target is emptied too.</li>
 <li><strong>Append to Title:</strong> Add text to the beginning or end of the title.</li>
-<li><strong>Date to Title:</strong> Insert the file&rsquo;s modification date into the title.</li>
+<li><strong>Date to Title:</strong> Move a date already in the title (e.g. 15.03.2024 or 20240315) to the beginning or end of the title, written uniformly as 2024-03-15.</li>
 <li><strong>Split:</strong> Split a field&rsquo;s content at a separator into two target fields (copy or cut the source field). Numeric fields (track/disc/movement number, year) are supported; entries without a parseable number are skipped.</li>
 <li><strong>Separate name &amp; sorting:</strong> Resolves a comma sort form (e.g. &laquo;Lennon, John&raquo;) in entries with an empty sort field: the original value moves into the sort field, and the name field (Title, Artist, Album Artist, Album or Composer) is flipped into natural order (&laquo;John Lennon&raquo;). Ambiguous cases with multiple commas are unchecked initially.</li>
 <li><strong>Numbers from File Name:</strong> for audio files that are already in the library, fills empty track and disc numbers from the file and folder name (like the import, see <a href="#import">section 3</a>) and writes them into the file &ndash; except for files that were added with <strong>Leave in Place</strong>. It reads the name of the original; a copied file carries the name sCollect gave it in the library &ndash; if the number was only in the old name, import the folder again.</li>
@@ -419,6 +420,11 @@
 <p>sCollect can remember the last playback position for each entry and resume there next time &ndash; just like an audiobook or Podcast. Whether a position is remembered is set <strong>globally per media type</strong> under <strong>Settings &gt; Playback/Playlist &gt; Remember playback position</strong> (on by default for all movie types and all audio types except music &ndash; so also for audiobooks, podcasts and sound recordings &ndash;; off for music).</p>
 <p>When playback resumes at a remembered position, the <strong>&laquo;From the beginning&raquo;</strong> button appears briefly &ndash; one click starts the track from the beginning instead.</p>
 
+<h3 id="lesen">Reading books</h3>
+<p>Double-clicking a book opens it in the sCollect <strong>reading window</strong> &ndash; PDFs, EPUBs and comics in CBZ format, even when they are filed under Miscellaneous. Whatever is playing keeps playing. You can turn pages with the arrow keys, with the arrows at the bottom of the window and, for EPUBs, by clicking the left or right margin of the page. At the top of the window, <strong>&laquo;Table of Contents&raquo;</strong> opens the chapters; for EPUBs, <strong>&laquo;Appearance&raquo;</strong> lets you set the text size (<strong>&laquo;Smaller Text&raquo;</strong>, <strong>&laquo;Larger Text&raquo;</strong>) and the <strong>&laquo;Background&raquo;</strong>: <strong>&laquo;Light&raquo;</strong>, <strong>&laquo;Sepia&raquo;</strong> or <strong>&laquo;Dark&raquo;</strong>. The window remembers its size and position; as with any window, the green button switches to full screen.</p>
+<p>sCollect remembers where you are &ndash; the page for PDFs, the chapter and the position within it for EPUBs, the image for comics &ndash; and reopens the book there. As with audiobooks, <strong>Remember playback position</strong> controls whether the position is remembered; for books it is on from the start. If you read to the last page, that counts as a play, and next time the book starts from the beginning. In the editor, the position appears on the <strong>File Info</strong> tab under <strong>&laquo;Reading&raquo;</strong>; <strong>&laquo;Read from the Beginning&raquo;</strong> resets it.</p>
+<p>Books with copy protection and formats the reading window does not know (such as MOBI, AZW or CBR) are opened by sCollect in the default app, as before.</p>
+
 <h3>Fixed start and stop markers</h3>
 <p>In the metadata editor, on the <strong>File Info</strong> tab, section <strong>Playback</strong>, you can set fixed markers: the entry then plays only from <strong>Start</strong> to <strong>Stop</strong> &ndash; handy for skipping an intro or silence at the end. Enter times in <code>MMM:SS</code> format, with thousandths after the comma (e.g. <code>3:45,500</code>). The <strong>&laquo;Apply&raquo;</strong> button sets the respective field to the current playback position.</p>
 <aside>
@@ -445,7 +451,7 @@
 <h3>Standard Playlists</h3>
 <p>When you point at the &laquo;Playlists&raquo; heading in the sidebar, three buttons appear next to it: <strong>+</strong> for a new playlist, the gear for a smart playlist and the folder icon for a folder. Entries go in by drag &amp; drop from the media list or via the context menu &laquo;Add to Playlist&raquo;; &laquo;Remove from playlist only&raquo; takes them out again without deleting them from the library.</p>
 
-<p>A playlist under a category (such as Audio) only accepts entries of that category. For a mixed list, use the playlists at the very bottom of the sidebar. When you delete a playlist or a folder, sCollect asks first; a folder takes its playlists with it, while the entries themselves remain in the library.</p>
+<p>A playlist under a category (such as Audio) only accepts entries of that category. For a mixed list, use the playlists at the very bottom of the sidebar. When you delete a playlist or a folder, sCollect asks first; a folder takes its playlists with it, while the entries themselves remain in the library. <strong>Edit &gt; Undo</strong> (<kbd>&#8984;Z</kbd>) brings a deleted playlist back.</p>
 
 <p>If you drag files from the <strong>Finder</strong> onto a playlist, they are imported first &ndash; with the import dialog and duplicate detection &ndash; and only then go into the list; see <a href="#import">Importing Media</a> (section 3).</p>
 

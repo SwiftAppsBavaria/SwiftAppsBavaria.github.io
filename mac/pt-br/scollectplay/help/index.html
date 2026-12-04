@@ -110,7 +110,7 @@
 <h3>Lista de faixas</h3>
 <ul>
 
-<li><strong>Personalizar colunas:</strong> Clique com o botão direito em um cabeçalho de coluna &gt; <em>Personalizar colunas&hellip;</em> para escolher as colunas visíveis. Visibilidade, ordem e larguras valem para cada tipo de mídia ou playlist; com uma biblioteca do sCollect, o sCollectPlay adota as colunas de lá como ponto de partida e lembra suas alterações neste Mac.</li>
+<li><strong>Personalizar colunas:</strong> Clique com o botão direito em um cabeçalho de coluna &gt; <em>Personalizar colunas&hellip;</em> para escolher as colunas visíveis. Visibilidade, ordem e larguras valem para cada tipo de mídia ou playlist; com uma biblioteca do sCollect, o sCollectPlay adota as colunas de lá como ponto de partida e lembra suas alterações neste Mac. A coluna opcional <strong>Caminho</strong> mostra onde o arquivo está armazenado no disco &ndash; nos itens vinculados, o local do arquivo original. Se a coluna for estreita demais, o caminho é encurtado no meio; o caminho completo aparece quando o ponteiro fica sobre ele.</li>
 
 
 <li><strong>Ordenar:</strong> Clique em um cabeçalho de coluna para ordenar por essa coluna; um novo clique inverte a ordem. Mantenha <strong>Shift</strong> pressionado para acrescentar outra coluna como ordenação secundária &ndash; as colunas ativas mostram uma seta e um número de ordem (por ex. <code>Álbum&darr;1</code>, <code>Artista&uarr;2</code>). Com <strong>Option-clique</strong> em um cabeçalho ativo, essa coluna é retirada da ordenação. Clicar com o botão direito em um cabeçalho oferece <em>Redefinir ordenação</em>, para voltar a ordenar apenas pela coluna principal. Cada playlist é ordenada separadamente; sua coluna <strong>N.º</strong> &ndash; a posição na playlist &ndash; volta à ordem original.</li>
@@ -158,6 +158,11 @@
 
 <h3>Reproduzir vídeo</h3>
 <p>Os filmes são abertos em uma janela de vídeo separada; ao final de um filme, a reprodução continua com a próxima faixa, desde que <strong>Continuar a reprodução ao final</strong> esteja ativado para o seu tipo de mídia. Você pode trocar as faixas de áudio e as legendas no menu <strong>Reprodução</strong>. Com <kbd>&#8984;&#8963;F</kbd> você entra no modo de tela cheia.</p>
+
+<h3 id="lesen">Ler livros</h3>
+<p>Um clique duplo em um livro o abre na <strong>janela de leitura</strong> do sCollectPlay &ndash; PDFs, EPUBs e quadrinhos no formato CBZ. O que estiver tocando continua tocando. Você pode virar as páginas com as teclas de seta, com as setas na parte de baixo da janela e, nos EPUBs, com um clique na margem esquerda ou direita da página. No alto da janela, <strong>“Sumário”</strong> abre os capítulos; nos EPUBs, em <strong>“Aparência”</strong> você ajusta o texto (<strong>“Texto menor”</strong>, <strong>“Texto maior”</strong>) e o <strong>“Fundo”</strong>: <strong>“Claro”</strong>, <strong>“Sépia”</strong> ou <strong>“Escuro”</strong>. A janela lembra o tamanho e a posição; a tela cheia funciona como em qualquer janela, pelo botão verde.</p>
+<p>O sCollectPlay memoriza onde você parou &ndash; nos PDFs a página, nos EPUBs o capítulo e o ponto dentro dele, nos quadrinhos a imagem &ndash; e reabre o livro ali. Na biblioteca nada muda: o ponto fica no sCollectPlay. Se o sCollect já memorizou um ponto para um livro, o sCollectPlay começa ali na primeira abertura. Se você ler até a última página, isso conta como uma reprodução, como uma faixa tocada até o fim, e na próxima vez o livro começa do início.</p>
+<p>Livros com proteção contra cópia e formatos que a janela de leitura não conhece (como MOBI, AZW ou CBR) o sCollectPlay continua abrindo no app padrão.</p>
 
 <h3>Reprodução externa</h3>
 <p>Alguns formatos não são compatíveis diretamente com o macOS ou com o AVFoundation. O sCollectPlay detecta isso e abre esses arquivos automaticamente em um player externo:</p>
@@ -215,7 +220,7 @@
 <li><strong>Criar:</strong> O botão de mais ao lado de <em>Minhas playlists</em> oferece <em>Nova playlist&hellip;</em> e <em>Nova playlist inteligente&hellip;</em>.</li>
 <li><strong>Preencher:</strong> <em>Adicionar à playlist</em> no menu de contexto da lista de faixas adiciona as faixas selecionadas a uma playlist ou cria uma nova; em uma playlist própria, <em>Remover da playlist</em> as retira novamente.</li>
 <li><strong>Playlists inteligentes</strong> se montam sozinhas de acordo com regras; <em>Editar</em> no menu de contexto altera as regras.</li>
-<li><strong>Renomear, excluir, enviar para o Apple Music, exportar para VLC:</strong> pelo menu de contexto da playlist.</li>
+<li><strong>Renomear, excluir, enviar para o Apple Music, exportar para VLC:</strong> pelo menu de contexto da playlist. <strong>Editar &gt; Desfazer</strong> (<kbd>&#8984;Z</kbd>) recupera uma playlist excluída.</li>
 </ul>
 <p>O sCollectPlay salva as playlists próprias neste Mac, nunca na biblioteca nem no XML; ele reencontra as faixas delas pelo caminho do arquivo, mesmo após um novo escaneamento.</p>
 

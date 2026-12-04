@@ -79,7 +79,7 @@
 <p>Hvis du allerede har et sCollect-bibliotek (f.eks. på en ekstern harddisk), velg <strong>Fil &gt; Velg et annet bibliotek&hellip;</strong> og naviger til bibliotekets hovedmappe (mappen der <code>.scollect</code>-pakken ligger). Alternativt kan du dobbeltklikke <code>.scollect</code>-pakken i Finder; sCollect spør da eventuelt etter den omkringliggende mappen, slik at også omslag og mediefiler er tilgjengelige.</p>
 
 <aside>
-<strong>Tips:</strong> Du kan ha flere biblioteker og bytte mellom dem via <strong>Fil &gt; Velg et annet bibliotek&hellip;</strong>. Nylig brukte biblioteker vises i undermenyen. Ved bytte fullføres først en pågående synkronisering eller filorganisering på en ryddig måte.
+<strong>Tips:</strong> Du kan ha flere biblioteker og bytte mellom dem via <strong>Fil &gt; Velg et annet bibliotek&hellip;</strong>. Nylig brukte biblioteker står under <strong>Fil &gt; Åpne sist brukte</strong>. Et bibliotek på en disk som ikke er koblet til, vises nedtonet; <strong>Tøm meny</strong> tømmer listen. Ved bytte fullføres først en pågående synkronisering eller filorganisering på en ryddig måte.
 </aside>
 
 <aside>
@@ -255,6 +255,7 @@
 
 <h3>Kjenne igjen lenkede objekter</h3>
 <p>Den valgfrie kolonnen <strong>Lenket</strong> &ndash; kolonneoverskriften viser et lenkesymbol &ndash; merker med en hake de objektene der filen ligger utenfor mediemappene. Det er filene som ble importert med <strong>La bli på plass</strong>: sCollect husker bare hvor de ligger. Uten hake ligger filen i en mediemappe i biblioteket. Siden importmodusen kan endres før hver import, inneholder et bibliotek ofte begge deler. Et klikk på kolonneoverskriften sorterer etter den og samler alle lenkede objekter. Haken er bare visning &ndash; den kan ikke klikkes, fordi et bytte ville bety at filen flyttes.</p>
+<p>Den valgfrie kolonnen <strong>Bane</strong> viser hvor filen ligger på disken &ndash; for lenkede objekter plasseringen til originalfilen. Hvis kolonnen er for smal, forkortes banen på midten; hele banen vises når pekeren hviler på den.</p>
 <p>I kontekstmenyen til et lenket objekt står det to Finder-kommandoer: <strong>Vis i Finder</strong> fører til originalfilen på dens egen plassering, <strong>Vis lenken i Finder</strong> til henvisningen som sCollect har opprettet for den i mediemappen. Finnes ikke originalfilen lenger, mangler den andre kommandoen, og <strong>Vis i Finder</strong> viser henvisningen.</p>
 
 
@@ -335,7 +336,7 @@
 <li><strong>Søk/Erstatt:</strong> Søk og erstatt tekst i ett eller flere felt.</li>
 <li><strong>Bytt/kopier felt:</strong> Bytte innholdet i to felt (f.eks. Artist &#8596; Albumartist) &ndash; eller overføre verdien fra det ene til det andre <em>enveis</em>. Knappen navngir da retningen (f.eks. &laquo;Tittel &#8594; Kommentar&raquo;), slik at det synes hvilket felt som overskrives. Tilhørende sorteringsfelt følger med automatisk. <strong>Kopiering spør først</strong>, for den lar seg ikke angre: målet mister sitt tidligere innhold, og der kilden er tom tømmes også målet.</li>
 <li><strong>Legg til i tittel:</strong> Legg til tekst i begynnelsen eller slutten av tittelen.</li>
-<li><strong>Dato til tittel:</strong> Sett inn filens endringsdato i tittelen.</li>
+<li><strong>Dato til tittel:</strong> Flytt en dato som allerede står i tittelen (f.eks. 15.03.2024 eller 20240315) til begynnelsen eller slutten av tittelen, i ensartet form 2024-03-15.</li>
 <li><strong>Del opp:</strong> Del opp innholdet i et felt ved et skilletegn i to målfelt (kopier eller klipp ut kildefeltet). Også tallfelt (spor-/disk-/satsnummer, år) støttes; oppføringer uten tall hoppes over.</li>
 <li><strong>Skill navn og sortering:</strong> Løser opp en komma-sorteringsform (f.eks. &laquo;Lennon, John&raquo;) i oppføringer med tomt sorteringsfelt: opprinnelsesverdien flyttes til sorteringsfeltet, og navnefeltet (Tittel, Artist, Albumartist, Album eller Komponist) snus til naturlig rekkefølge (&laquo;John Lennon&raquo;). Tvetydige tilfeller med flere komma er ikke avkrysset i utgangspunktet.</li>
 <li><strong>Numre fra filnavn:</strong> fyller for lydfiler som allerede finnes i biblioteket, tomme spor- og platenumre fra fil- og mappenavnet (som importen, se <a href="#import">avsnitt 3</a>) og skriver dem inn i filen &ndash; unntatt for filer som er importert med <strong>La bli på plass</strong>. Det er originalens navn som leses; en kopiert fil har i biblioteket det navnet sCollect ga den &ndash; sto nummeret bare i det gamle navnet, importer mappen på nytt.</li>
@@ -399,6 +400,11 @@
 <p>sCollect kan huske den sist nådde avspillingsposisjonen for hver oppføring og neste gang fortsette derfra &ndash; akkurat som ved en lydbok eller Podcast. Om en posisjon huskes, angir du <strong>globalt per medietype</strong> under <strong>Innstillinger &gt; Avspilling/Spilleliste &gt; Husk avspillingsposisjon</strong> (på som standard for alle filmtyper og alle lydtyper unntatt musikk &ndash; altså også lydbok, podkast og lydopptak &ndash;, av for musikk).</p>
 <p>Når avspillingen gjenopptas ved en husket posisjon, vises kort knappen <strong>&laquo;Fra begynnelsen&raquo;</strong> &ndash; et klikk starter sporet fra begynnelsen i stedet.</p>
 
+<h3 id="lesen">Lese bøker</h3>
+<p>Dobbeltklikk på en bok for å åpne den i <strong>lesevinduet</strong> i sCollect &ndash; PDF-er, EPUB-er og tegneserier i CBZ-format, også når de ligger under Diverse. Det som spilles, fortsetter å spille. Du blar med piltastene, med pilene nederst i vinduet og i EPUB-er med et klikk i venstre eller høyre marg på siden. Øverst i vinduet åpner <strong>&laquo;Innholdsfortegnelse&raquo;</strong> kapitlene; i EPUB-er stiller du under <strong>&laquo;Utseende&raquo;</strong> inn teksten (<strong>&laquo;Mindre tekst&raquo;</strong>, <strong>&laquo;Større tekst&raquo;</strong>) og <strong>&laquo;Bakgrunn&raquo;</strong>: <strong>&laquo;Lys&raquo;</strong>, <strong>&laquo;Sepia&raquo;</strong> eller <strong>&laquo;Mørk&raquo;</strong>. Vinduet husker størrelse og plassering; fullskjermmodus får du som i alle vinduer med den grønne knappen.</p>
+<p>sCollect husker hvor du er &ndash; i PDF-er siden, i EPUB-er kapittelet og stedet i det, i tegneserier bildet &ndash; og åpner boken der igjen. Om stedet huskes, styrer du som for lydbøker med <strong>Husk avspillingsposisjon</strong>; for bøker er det slått på fra starten. Leser du til siste side, teller det som en avspilling, og neste gang begynner boken fra starten. I redigereren står stedet på fanen <strong>Filinfo</strong> under <strong>&laquo;Lesing&raquo;</strong>; <strong>&laquo;Les fra begynnelsen&raquo;</strong> tilbakestiller det.</p>
+<p>Bøker med kopibeskyttelse og formater som lesevinduet ikke kjenner (for eksempel MOBI, AZW eller CBR), åpner sCollect som før i standardappen.</p>
+
 <h3>Faste start- og stoppmarkeringer</h3>
 <p>I metadataredigereren kan du på fanen <strong>Filinfo</strong>, avsnittet <strong>Avspilling</strong>, angi faste markeringer: oppføringen spilles da bare av fra <strong>Start</strong> til <strong>Stopp</strong> &ndash; praktisk for å hoppe over en introduksjon eller stillhet på slutten. Tider i formatet <code>MMM:SS</code>, tusendeler etter kommaet (f.eks. <code>3:45,500</code>). Knappen <strong>&laquo;Bruk&raquo;</strong> setter det aktuelle feltet til den gjeldende avspillingsposisjonen.</p>
 <aside>
@@ -443,7 +449,7 @@
 <h3>Vanlige spillelister</h3>
 <p>Peker du på overskriften &laquo;Spillelister&raquo; i sidefeltet, vises tre knapper ved siden av: <strong>+</strong> for en ny spilleliste, tannhjulet for en smart spilleliste og mappesymbolet for en mappe. Elementer legger du inn ved å dra dem fra medielisten eller via kontekstmenyen &laquo;Legg til i spilleliste&raquo;; &laquo;Fjern kun fra spillelisten&raquo; tar dem ut igjen uten å slette dem fra biblioteket.</p>
 
-<p>En spilleliste under en kategori (f.eks. Lyd) tar bare imot elementer fra den kategorien. For en blandet liste bruker du spillelistene helt nederst i sidefeltet. Når du sletter en spilleliste eller en mappe, spør sCollect først; en mappe tar med seg spillelistene sine, mens elementene selv blir værende i biblioteket.</p>
+<p>En spilleliste under en kategori (f.eks. Lyd) tar bare imot elementer fra den kategorien. For en blandet liste bruker du spillelistene helt nederst i sidefeltet. Når du sletter en spilleliste eller en mappe, spør sCollect først; en mappe tar med seg spillelistene sine, mens elementene selv blir værende i biblioteket. <strong>Rediger &gt; Angre</strong> (<kbd>&#8984;Z</kbd>) henter tilbake en slettet spilleliste.</p>
 
 <p>Drar du filer fra <strong>Finder</strong> til en spilleliste, blir de først importert &ndash; med importdialog og duplikatgjenkjenning &ndash; og kommer deretter inn i listen; se <a href="#import">Importere medier</a> (avsnitt 3).</p>
 

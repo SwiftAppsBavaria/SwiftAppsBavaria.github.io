@@ -110,7 +110,7 @@
 <h3>Médialista</h3>
 <ul>
 
-<li><strong>Oszlopok testreszabása:</strong> Jobb egérgombos kattintás egy oszlopfejlécre &gt; <em>Oszlopok testreszabása&hellip;</em>: itt választhatja ki a látható oszlopokat. A láthatóság, a sorrend és a szélességek médiatípusonként, illetve lejátszási listánként érvényesek; sCollect médiatár esetén a sCollectPlay kiindulásként onnan veszi át az oszlopokat, a módosításait pedig ezen a Macen jegyzi meg.</li>
+<li><strong>Oszlopok testreszabása:</strong> Jobb egérgombos kattintás egy oszlopfejlécre &gt; <em>Oszlopok testreszabása&hellip;</em>: itt választhatja ki a látható oszlopokat. A láthatóság, a sorrend és a szélességek médiatípusonként, illetve lejátszási listánként érvényesek; sCollect médiatár esetén a sCollectPlay kiindulásként onnan veszi át az oszlopokat, a módosításait pedig ezen a Macen jegyzi meg. A megjeleníthető <strong>Útvonal</strong> oszlop megmutatja, hol található a fájl a lemezen &ndash; hivatkozott elemeknél az eredeti fájl helyét. Ha az oszlop túl keskeny, az útvonal középen rövidül; a teljes útvonal akkor jelenik meg, ha a mutató rajta időzik.</li>
 
 
 <li><strong>Rendezés:</strong> Egy oszlopfejlécre kattintva az adott oszlop szerint rendez; újabb kattintás megfordítja a sorrendet. Tartsa lenyomva a <strong>Shift</strong> billentyűt, hogy további oszlopot adjon hozzá másodlagos rendezésként &ndash; az aktív oszlopok nyilat és sorszámot mutatnak (pl. <code>Album&darr;1</code>, <code>Előadó&uarr;2</code>). Az aktív oszlopfejlécre való <strong>Option-kattintással</strong> az oszlop ismét kikerül a rendezésből. Az oszlopfejlécre jobb gombbal kattintva a <em>Rendezés visszaállítása</em> jelenik meg, hogy ismét csak a fő oszlop szerint rendezzen. Minden lejátszási lista külön rendez; a <strong>Sorsz.</strong> oszlopa &ndash; a lejátszási listában elfoglalt hely &ndash; visszaállítja az eredeti sorrendet.</li>
@@ -158,6 +158,11 @@
 
 <h3>Videólejátszás</h3>
 <p>A filmek külön videóablakban nyílnak meg; egy film végén a lejátszás a következő számmal folytatódik, ha a film médiatípusánál be van kapcsolva a <strong>Lejátszás folytatása a végén</strong> beállítás. A hangsávokat és a feliratokat a <strong>Lejátszás</strong> menüben válthatja. A <kbd>&#8984;&#8963;F</kbd> billentyűvel válthat teljes képernyős módba.</p>
+
+<h3 id="lesen">Könyvek olvasása</h3>
+<p>Egy könyvre duplán kattintva az a sCollectPlay <strong>olvasóablakában</strong> nyílik meg &ndash; PDF-ek, EPUB-ok és CBZ formátumú képregények. Ami éppen szól, az közben tovább szól. Lapozni a nyílbillentyűkkel, az ablak alján lévő nyilakkal, EPUB-oknál pedig az oldal bal vagy jobb szélére kattintva is lehet. Az ablak tetején a <strong>&laquo;Tartalomjegyzék&raquo;</strong> megnyitja a fejezeteket; EPUB-oknál a <strong>&laquo;Megjelenés&raquo;</strong> alatt állíthatja be a betűméretet (<strong>&laquo;Kisebb betűméret&raquo;</strong>, <strong>&laquo;Nagyobb betűméret&raquo;</strong>) és a <strong>&laquo;Háttér&raquo;</strong> beállítást: <strong>&laquo;Világos&raquo;</strong>, <strong>&laquo;Szépia&raquo;</strong> vagy <strong>&laquo;Sötét&raquo;</strong>. Az ablak megjegyzi a méretét és a helyzetét; teljes képernyőre, mint minden ablaknál, a zöld gombbal válthat.</p>
+<p>A sCollectPlay megjegyzi, hol tart &ndash; PDF-eknél az oldalt, EPUB-oknál a fejezetet és azon belül a helyet, képregényeknél a képet &ndash;, és ott nyitja meg újra a könyvet. A médiatárban közben semmit sem változtat: a hely a sCollectPlay alkalmazásban marad. Ha a sCollect egy könyvnél már megjegyzett egy helyet, a sCollectPlay az első megnyitáskor ott kezd. Ha az utolsó oldalig elolvassa, az lejátszásnak számít, akárcsak egy végig lejátszott szám, és legközelebb a könyv az elejéről indul.</p>
+<p>A másolásvédett könyveket és azokat a formátumokat, amelyeket az olvasóablak nem ismer (például MOBI, AZW vagy CBR), a sCollectPlay a korábbiakhoz hasonlóan az alapértelmezett alkalmazásban nyitja meg.</p>
 
 <h3>Külső lejátszás</h3>
 <p>Egyes formátumokat a macOS, illetve az AVFoundation nem támogat közvetlenül. A sCollectPlay ezt felismeri, és automatikusan külső lejátszóban nyitja meg ezeket a fájlokat:</p>
@@ -215,7 +220,7 @@
 <li><strong>Létrehozás:</strong> A <em>Saját lejátszási listák</em> melletti plusz az <em>Új lejátszási lista&hellip;</em> és az <em>Új intelligens lejátszási lista&hellip;</em> lehetőséget kínálja.</li>
 <li><strong>Feltöltés:</strong> A médialista helyi menüjében a <em>Hozzáadás a lejátszási listához</em> a kijelölt számokat egy lejátszási listához adja, vagy újat hoz létre; saját lejátszási listában az <em>Eltávolítás a lejátszási listából</em> újra kiveszi őket.</li>
 <li><strong>Az intelligens lejátszási listák</strong> szabályok alapján maguktól állnak össze; a helyi menü <em>Szerkesztés</em> parancsa módosítja a szabályokat.</li>
-<li><strong>Átnevezés, törlés, küldés az Apple Musicba, exportálás VLC-hez:</strong> a lejátszási lista helyi menüjéből.</li>
+<li><strong>Átnevezés, törlés, küldés az Apple Musicba, exportálás VLC-hez:</strong> a lejátszási lista helyi menüjéből. A <strong>Szerkesztés &gt; Visszavonás</strong> (<kbd>&#8984;Z</kbd>) visszahozza a törölt lejátszási listát.</li>
 </ul>
 <p>A saját lejátszási listákat a sCollectPlay ezen a Macen tárolja, soha nem a médiatárban vagy az XML-ben; a számaikat a fájl elérési útja alapján találja meg újra, egy új beolvasás után is.</p>
 

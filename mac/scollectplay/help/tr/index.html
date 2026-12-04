@@ -110,7 +110,7 @@
 <h3>Parça listesi</h3>
 <ul>
 
-<li><strong>Sütunları özelleştir:</strong> Bir sütun başlığına sağ tıklayın &gt; <em>Sütunları özelleştir&hellip;</em> ile görünecek sütunları seçersiniz. Görünürlük, sıra ve genişlikler her ortam türü veya çalma listesi için ayrı geçerlidir; bir sCollect kitaplığında sCollectPlay oradaki sütunları başlangıç değeri olarak alır, değişikliklerinizi ise bu Mac'te hatırlar.</li>
+<li><strong>Sütunları özelleştir:</strong> Bir sütun başlığına sağ tıklayın &gt; <em>Sütunları özelleştir&hellip;</em> ile görünecek sütunları seçersiniz. Görünürlük, sıra ve genişlikler her ortam türü veya çalma listesi için ayrı geçerlidir; bir sCollect kitaplığında sCollectPlay oradaki sütunları başlangıç değeri olarak alır, değişikliklerinizi ise bu Mac'te hatırlar. İsteğe bağlı <strong>Yol</strong> sütunu dosyanın diskte nerede bulunduğunu gösterir &ndash; bağlantılı öğelerde özgün dosyanın konumunu. Sütun çok darsa yol ortadan kısaltılır; imleç üzerinde durduğunda yolun tamamı görünür.</li>
 
 
 <li><strong>Sıralama:</strong> Bir sütun başlığına tıklamak o sütuna göre sıralar; tekrar tıklamak sıralama yönünü tersine çevirir. Başka bir sütunu ikincil sıralama olarak eklemek için <strong>Shift</strong> tuşunu basılı tutun &ndash; etkin sütunlar bir ok ve sıra numarası gösterir (örn. <code>Albüm&darr;1</code>, <code>Sanatçı&uarr;2</code>). Etkin bir sütun başlığına <strong>Option-tıklamak</strong> o sütunu sıralamadan yeniden çıkarır. Sütun başlığına sağ tıklamak <em>Sıralamayı sıfırla</em> seçeneğini sunar, böylece yeniden yalnızca ana sütuna göre sıralanır. Her çalma listesi kendi başına sıralanır; <strong>No.</strong> sütunu &ndash; çalma listesindeki konum &ndash; özgün sıraya geri döndürür.</li>
@@ -158,6 +158,11 @@
 
 <h3>Video kaydı yürütme</h3>
 <p>Filmler ayrı bir video penceresinde açılır; bir filmin sonunda, ortam türü için <strong>Sonunda oynatmaya devam et</strong> açıksa kayıttan yürütme sonraki parçayla devam eder. Ses parçalarını ve alt yazıları <strong>Kaydı Yürütme</strong> menüsünden değiştirebilirsiniz. <kbd>&#8984;&#8963;F</kbd> ile tam ekran moduna geçersiniz.</p>
+
+<h3 id="lesen">Kitap okuma</h3>
+<p>Bir kitaba çift tıklamak onu sCollectPlay&rsquo;in <strong>okuma penceresinde</strong> açar &ndash; PDF&rsquo;ler, EPUB&rsquo;lar ve CBZ biçimindeki çizgi romanlar. O sırada çalan şey çalmaya devam eder. Sayfaları ok tuşlarıyla, pencerenin altındaki oklarla ve EPUB&rsquo;larda sayfanın sol veya sağ kenarına tıklayarak çevirebilirsiniz. Pencerenin üstündeki <strong>&laquo;İçindekiler&raquo;</strong> bölümleri açar; EPUB&rsquo;larda <strong>&laquo;Görünüm&raquo;</strong> altında yazıyı (<strong>&laquo;Yazıyı Küçült&raquo;</strong>, <strong>&laquo;Yazıyı Büyüt&raquo;</strong>) ve <strong>&laquo;Arka Plan&raquo;</strong> rengini ayarlarsınız: <strong>&laquo;Açık&raquo;</strong>, <strong>&laquo;Sepya&raquo;</strong> veya <strong>&laquo;Koyu&raquo;</strong>. Pencere boyutunu ve konumunu hatırlar; tam ekran, her pencerede olduğu gibi yeşil düğmeyle açılır.</p>
+<p>sCollectPlay nerede kaldığınızı hatırlar &ndash; PDF&rsquo;lerde sayfayı, EPUB&rsquo;larda bölümü ve içindeki yeri, çizgi romanlarda resmi &ndash; ve kitabı orada yeniden açar. Bu sırada kitaplıkta hiçbir şeyi değiştirmez: Yer sCollectPlay&rsquo;de kalır. sCollect bir kitap için zaten bir yer hatırlamışsa sCollectPlay ilk açılışta oradan başlar. Son sayfaya kadar okursanız bu, sonuna kadar çalınmış bir parçada olduğu gibi bir çalma sayılır ve kitap bir dahaki sefere baştan başlar.</p>
+<p>Kopya korumalı kitapları ve okuma penceresinin tanımadığı biçimleri (örneğin MOBI, AZW veya CBR) sCollectPlay eskisi gibi varsayılan uygulamada açar.</p>
 
 <h3>Harici oynatma</h3>
 <p>Bazı biçimler macOS veya AVFoundation tarafından doğrudan desteklenmez. sCollectPlay bunu algılar ve bu dosyaları otomatik olarak harici bir oynatıcıda açar:</p>
@@ -215,7 +220,7 @@
 <li><strong>Oluşturmak:</strong> <em>Çalma Listelerim</em> yanındaki artı, <em>Yeni Çalma Listesi&hellip;</em> ve <em>Yeni akıllı çalma listesi&hellip;</em> seçeneklerini sunar.</li>
 <li><strong>Doldurmak:</strong> Parça listesinin bağlam menüsündeki <em>Çalma listesine ekle</em>, işaretli parçaları bir çalma listesine ekler ya da yeni bir liste oluşturur; kendi çalma listenizde <em>Çalma listesinden kaldır</em> onları yeniden çıkarır.</li>
 <li><strong>Akıllı çalma listeleri</strong> kurallara göre kendiliğinden oluşur; bağlam menüsündeki <em>Düzenle</em> kuralları değiştirir.</li>
-<li><strong>Yeniden adlandırmak, silmek, Apple Music'e göndermek, VLC için aktarmak:</strong> çalma listesinin bağlam menüsünden.</li>
+<li><strong>Yeniden adlandırmak, silmek, Apple Music'e göndermek, VLC için aktarmak:</strong> çalma listesinin bağlam menüsünden. <strong>Düzen &gt; Geri Al</strong> (<kbd>&#8984;Z</kbd>) silinen bir çalma listesini geri getirir.</li>
 </ul>
 <p>Kendi çalma listelerinizi sCollectPlay bu Mac'te saklar, asla kitaplıkta ya da XML'de değil; içerdikleri parçaları dosya yolu üzerinden yeniden bulur, yeni bir taramadan sonra bile.</p>
 

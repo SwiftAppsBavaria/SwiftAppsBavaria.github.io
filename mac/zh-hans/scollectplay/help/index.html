@@ -110,7 +110,7 @@
 <h3>曲目列表</h3>
 <ul>
 
-<li><strong>自定义列：</strong>右键点击列标题 &gt; <em>自定义列&hellip;</em>可选择要显示的列。可见性、顺序和宽度按媒体类型或播放列表分别生效；对于 sCollect 媒体库，sCollectPlay 会以那里的列设置作为初始值，你的更改则记在这台 Mac 上。</li>
+<li><strong>自定义列：</strong>右键点击列标题 &gt; <em>自定义列&hellip;</em>可选择要显示的列。可见性、顺序和宽度按媒体类型或播放列表分别生效；对于 sCollect 媒体库，sCollectPlay 会以那里的列设置作为初始值，你的更改则记在这台 Mac 上。 可显示的<strong>路径</strong>列显示文件在磁盘上的位置——对于链接的项目，显示原始文件的位置。列太窄时，路径会在中间截断；将指针停留在上面即可看到完整路径。</li>
 
 
 <li><strong>排序：</strong>点击列标题按该列排序；再次点击可反转排序顺序。按住 <strong>Shift</strong> 可再添加一列作为次级排序 &ndash; 处于排序中的列会显示箭头和顺序编号（例如 <code>专辑&darr;1</code>、<code>艺术家&uarr;2</code>）。在处于排序中的列标题上 <strong>Option-点击</strong>，可把该列重新移出排序。右键点击列标题会提供<em>重置排序</em>，以便重新只按主列排序。每个播放列表各自排序；其<strong>编号</strong>列 &ndash; 即在播放列表中的位置 &ndash; 可恢复原始顺序。</li>
@@ -158,6 +158,11 @@
 
 <h3>播放视频</h3>
 <p>电影会在单独的视频窗口中打开；一部电影结束后，如果其媒体类型开启了<strong>结束后继续播放</strong>，会继续播放下一首曲目。音轨和字幕可以在<strong>播放</strong>菜单中切换。使用 <kbd>&#8984;&#8963;F</kbd> 可切换到全屏模式。</p>
+
+<h3 id="lesen">阅读图书</h3>
+<p>双击一本图书，即可在 sCollectPlay 的<strong>阅读窗口</strong>中打开它 &ndash; 支持 PDF、EPUB 以及 CBZ 格式的漫画。正在播放的内容会继续播放。翻页可以使用方向键或窗口底部的箭头，在 EPUB 中也可以点击页面的左边缘或右边缘。窗口顶部的<strong>「目录」</strong>可打开章节；在 EPUB 中，可在<strong>「外观」</strong>下设置字体大小（<strong>「缩小字体」</strong>、<strong>「放大字体」</strong>）和<strong>「背景」</strong>：<strong>「浅色」</strong>、<strong>「棕褐色」</strong>或<strong>「深色」</strong>。窗口会记住大小和位置；与其他窗口一样，通过绿色按钮进入全屏。</p>
+<p>sCollectPlay 会记住你读到的位置 &ndash; PDF 记住页面，EPUB 记住章节及其中的位置，漫画记住图片 &ndash; 下次从该处重新打开图书。这不会更改媒体库：位置保存在 sCollectPlay 中。如果 sCollect 已为某本图书记住了位置，sCollectPlay 第一次打开它时就从那里开始。读到最后一页时，像播放完毕的曲目一样计为一次播放，下次图书将从头开始。</p>
+<p>带有复制保护的图书以及阅读窗口不支持的格式（例如 MOBI、AZW 或 CBR），sCollectPlay 仍像以前一样用默认程序打开。</p>
 
 <h3>外部播放</h3>
 <p>某些格式不被 macOS 或 AVFoundation 直接支持。sCollectPlay 会检测到这种情况，并自动在外部播放器中打开这些文件：</p>
@@ -215,7 +220,7 @@
 <li><strong>创建：</strong><em>我的播放列表</em>旁边的加号提供<em>新建播放列表&hellip;</em>和<em>新建智能播放列表&hellip;</em>。</li>
 <li><strong>添加：</strong>曲目列表右键菜单中的<em>添加到播放列表</em>会将所选曲目添加到某个播放列表，或新建一个播放列表；在自己的播放列表中，<em>从播放列表移除</em>可将曲目再次移出。</li>
 <li><strong>智能播放列表</strong>会按规则自动组合；右键菜单中的<em>编辑</em>可修改规则。</li>
-<li><strong>重命名、删除、发送到 Apple Music、导出到 VLC：</strong>通过播放列表的右键菜单。</li>
+<li><strong>重命名、删除、发送到 Apple Music、导出到 VLC：</strong>通过播放列表的右键菜单。<strong>编辑 &gt; 撤销</strong>（<kbd>&#8984;Z</kbd>）可恢复已删除的播放列表。</li>
 </ul>
 <p>sCollectPlay 将你自己的播放列表保存在这台 Mac 上，绝不写入媒体库或 XML；它通过文件路径重新找到其中的曲目，即使重新扫描后也是如此。</p>
 

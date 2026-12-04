@@ -79,7 +79,7 @@
 <p>Pokud již máte knihovnu sCollect (např. na externím disku), zvolte <strong>Soubor &gt; Vybrat jinou knihovnu&hellip;</strong> a přejděte do hlavní složky knihovny (složky, ve které leží balíček <code>.scollect</code>). Případně můžete balíček <code>.scollect</code> otevřít dvojklikem ve Finderu; sCollect se pak případně zeptá na okolní složku, aby byly dostupné také obaly a mediální soubory.</p>
 
 <aside>
-<strong>Tip:</strong> Můžete mít více knihoven a přepínat mezi nimi pomocí <strong>Soubor &gt; Vybrat jinou knihovnu&hellip;</strong> Naposledy použité knihovny se zobrazí v podmenu. Při přepnutí se nejprve řádně dokončí probíhající synchronizace nebo organizace souborů.
+<strong>Tip:</strong> Můžete mít více knihoven a přepínat mezi nimi pomocí <strong>Soubor &gt; Vybrat jinou knihovnu&hellip;</strong> Naposledy použité knihovny najdete v <strong>Soubor &gt; Poslední položky</strong>. Knihovna na disku, který není připojený, je zobrazena šedě; <strong>Vyprázdnit nabídku</strong> seznam vyprázdní. Při přepnutí se nejprve řádně dokončí probíhající synchronizace nebo organizace souborů.
 </aside>
 
 <aside>
@@ -255,6 +255,7 @@
 
 <h3>Rozpoznání propojených objektů</h3>
 <p>Volitelný sloupec <strong>Propojeno</strong> &ndash; v jeho záhlaví je symbol řetězu &ndash; označuje zaškrtnutím objekty, jejichž soubor leží mimo složky médií. Jsou to soubory importované volbou <strong>Ponechat na místě</strong>: sCollect si pamatuje jen jejich umístění. Bez zaškrtnutí leží soubor ve složce médií knihovny. Protože režim importu lze změnit před každým importem, knihovna často obsahuje obojí. Kliknutí na záhlaví sloupce podle něj seřadí seznam a shromáždí všechny propojené objekty. Zaškrtnutí je pouze informativní &ndash; nelze na ně kliknout, protože změna by znamenala přesun souboru.</p>
+<p>Volitelný sloupec <strong>Cesta</strong> ukazuje, kde je soubor uložen na disku &ndash; u propojených položek umístění původního souboru. Je-li sloupec příliš úzký, cesta se zkrátí uprostřed; celá cesta se zobrazí, když na ní spočine ukazatel.</p>
 <p>V kontextové nabídce propojeného objektu jsou dvě položky pro Finder: <strong>Zobrazit ve Finderu</strong> vede k původnímu souboru na jeho vlastním místě, <strong>Zobrazit odkaz ve Finderu</strong> k odkazu, který pro něj sCollect vytvořil ve složce médií. Pokud původní soubor už neexistuje, druhá položka chybí a <strong>Zobrazit ve Finderu</strong> ukáže odkaz.</p>
 
 
@@ -335,7 +336,7 @@
 <li><strong>Najít/Nahradit:</strong> Hledání a nahrazení textu v jednom nebo více polích.</li>
 <li><strong>Prohodit/kopírovat pole:</strong> Prohodit obsah dvou polí (např. Interpret &#8596; Interpret alba) &ndash; nebo převzít hodnotu jednoho do druhého <em>jednosměrně</em>. Tlačítko přitom pojmenuje směr (např. &laquo;Název &#8594; Komentář&raquo;), aby bylo vidět, které pole se přepisuje. Příslušná řadicí pole se vedou automaticky. <strong>Kopírování se ptá</strong>, protože je nevratné: cíl přijde o svůj dosavadní obsah, a kde je zdroj prázdný, vyprázdní se i cíl.</li>
 <li><strong>Doplnit název:</strong> Přidání textu na začátek nebo konec názvu.</li>
-<li><strong>Datum do názvu:</strong> Vložení data změny souboru do názvu.</li>
+<li><strong>Datum do názvu:</strong> Přesunutí data, které už je v názvu (např. 15.03.2024 nebo 20240315), na začátek nebo konec názvu v jednotném tvaru 2024-03-15.</li>
 <li><strong>Rozdělit:</strong> Rozdělení obsahu pole podle oddělovače do dvou cílových polí (zkopírování nebo vyjmutí zdrojového pole). Podporována jsou i číselná pole (číslo stopy/disku/věty, rok); položky bez čísla budou přeskočeny.</li>
 <li><strong>Oddělit jméno a řazení:</strong> Vyřeší formu řazení s čárkou (např. &laquo;Lennon, John&raquo;) u položek s prázdným polem řazení: původní hodnota přejde do pole řazení a pole jména (Název, Interpret, Interpret alba, Album nebo Skladatel) se převrátí do přirozeného pořadí (&laquo;John Lennon&raquo;). Nejednoznačné případy s více čárkami nejsou zpočátku zaškrtnuté.</li>
 <li><strong>Čísla z názvu souboru:</strong> u zvukových souborů, které už jsou v knihovně, doplní prázdná čísla skladeb a disků z názvu souboru a složky (jako import, viz <a href="#import">oddíl 3</a>) a zapíše je do souboru &ndash; kromě souborů převzatých volbou <strong>Ponechat na místě</strong>. Čte se název originálu; zkopírovaný soubor nese v knihovně název, který mu dal sCollect &ndash; pokud bylo číslo jen ve starém názvu, naimportujte složku znovu.</li>
@@ -399,6 +400,11 @@
 <p>sCollect si může u každé položky zapamatovat naposledy dosaženou pozici přehrávání a při příštím přehrávání pokračovat od tohoto místa &ndash; jako u audioknihy nebo podcastu. Zda se pozice pamatuje, určujete <strong>globálně podle typu médií</strong> v <strong>Nastavení &gt; Přehrávání/Playlist &gt; Zapamatovat pozici přehrávání</strong> (ve výchozím nastavení zapnuto pro všechny filmové typy a všechny zvukové typy kromě hudby &ndash; tedy i pro audioknihu, podcast a zvukový záznam &ndash;, vypnuto pro hudbu).</p>
 <p>Když přehrávání pokračuje od zapamatované pozice, na okamžik se objeví tlačítko <strong>&laquo;Od začátku&raquo;</strong> &ndash; kliknutí spustí skladbu místo toho od začátku.</p>
 
+<h3 id="lesen">Čtení knih</h3>
+<p>Dvojitým kliknutím na knihu ji otevřete v <strong>okně čtení</strong> aplikace sCollect &ndash; PDF, EPUB a komiksy ve formátu CBZ, i když jsou zařazeny pod <em>Různé</em>. To, co se právě přehrává, přitom hraje dál. Listovat můžete klávesami se šipkami, šipkami dole v okně a u EPUB také kliknutím na levý nebo pravý okraj stránky. Nahoře v okně otevře <strong>&laquo;Obsah&raquo;</strong> kapitoly; u EPUB nastavíte pod <strong>&laquo;Vzhled&raquo;</strong> písmo (<strong>&laquo;Menší písmo&raquo;</strong>, <strong>&laquo;Větší písmo&raquo;</strong>) a <strong>&laquo;Pozadí&raquo;</strong>: <strong>&laquo;Světlé&raquo;</strong>, <strong>&laquo;Sépie&raquo;</strong> nebo <strong>&laquo;Tmavé&raquo;</strong>. Okno si pamatuje svou velikost a polohu; na celou obrazovku ho přepnete jako každé okno zeleným tlačítkem.</p>
+<p>sCollect si pamatuje, kde jste skončili &ndash; u PDF stránku, u EPUB kapitolu a místo v ní, u komiksů obrázek &ndash; a knihu tam znovu otevře. Zda se místo pamatuje, určujete stejně jako u audioknih pomocí <strong>Zapamatovat pozici přehrávání</strong>; pro knihy je to od začátku zapnuto. Dočtete-li až na poslední stránku, počítá se to jako přehrání a příště kniha začne od začátku. V editoru najdete místo na kartě <strong>Info o souboru</strong> pod <strong>&laquo;Čtení&raquo;</strong>; <strong>&laquo;Číst od začátku&raquo;</strong> ho vrátí na začátek.</p>
+<p>Knihy s ochranou proti kopírování a formáty, které okno čtení nezná (například MOBI, AZW nebo CBR), otevře sCollect jako dosud ve výchozí aplikaci.</p>
+
 <h3>Pevné značky začátku a konce</h3>
 <p>V editoru metadat můžete nastavit pevné značky na kartě <strong>Info o souboru</strong>, v sekci <strong>Přehrávání</strong>: položka se pak přehraje pouze od <strong>Začátku</strong> do <strong>Konce</strong> &ndash; hodí se to pro přeskočení úvodní znělky nebo ticha na konci. Časy ve formátu <code>MMM:SS</code>, tisíciny za čárkou (např. <code>3:45,500</code>). Tlačítko <strong>&laquo;Použít&raquo;</strong> nastaví příslušné pole na aktuální pozici přehrávání.</p>
 <aside>
@@ -443,7 +449,7 @@
 <h3>Standardní playlisty</h3>
 <p>Najedete-li v postranním panelu ukazatelem na nadpis &laquo;Playlisty&raquo;, objeví se vedle něj tři tlačítka: <strong>+</strong> pro nový playlist, ozubené kolečko pro chytrý playlist a symbol složky pro složku. Položky do něj dostanete přetažením ze seznamu médií (drag&amp;drop) nebo přes kontextovou nabídku &laquo;Přidat do playlistu&raquo;; &laquo;Odebrat pouze z playlistu&raquo; je z něj zase odebere, aniž by je smazala z knihovny.</p>
 
-<p>Playlist pod kategorií (např. Audio) přijímá jen položky této kategorie. Pro smíšený seznam použijte &laquo;Playlisty&raquo; úplně dole v postranním panelu. Při mazání playlistu nebo složky se sCollect zeptá; složka vezme své playlisty s sebou, samotné položky zůstanou v knihovně.</p>
+<p>Playlist pod kategorií (např. Audio) přijímá jen položky této kategorie. Pro smíšený seznam použijte &laquo;Playlisty&raquo; úplně dole v postranním panelu. Při mazání playlistu nebo složky se sCollect zeptá; složka vezme své playlisty s sebou, samotné položky zůstanou v knihovně. <strong>Úpravy &gt; Odvolat akci</strong> (<kbd>&#8984;Z</kbd>) smazaný playlist vrátí.</p>
 
 <p>Přetáhnete-li soubory z <strong>Finderu</strong> na playlist, nejprve se naimportují &ndash; s importním dialogem a detekcí duplikátů &ndash; a teprve potom se dostanou do seznamu; viz <a href="#import">Import médií</a> (část 3).</p>
 

@@ -110,7 +110,7 @@
 <h3>Sporliste</h3>
 <ul>
 
-<li><strong>Tilpass kolonner:</strong> Høyreklikk på en kolonneoverskrift &gt; <em>Tilpass kolonner&hellip;</em> velger de synlige kolonnene. Synlighet, rekkefølge og bredder gjelder per medietype eller spilleliste; ved et sCollect-bibliotek overtar sCollectPlay kolonnene derfra som utgangspunkt, og endringene dine husker den på denne Macen.</li>
+<li><strong>Tilpass kolonner:</strong> Høyreklikk på en kolonneoverskrift &gt; <em>Tilpass kolonner&hellip;</em> velger de synlige kolonnene. Synlighet, rekkefølge og bredder gjelder per medietype eller spilleliste; ved et sCollect-bibliotek overtar sCollectPlay kolonnene derfra som utgangspunkt, og endringene dine husker den på denne Macen. Den valgfrie kolonnen <strong>Bane</strong> viser hvor filen ligger på disken &ndash; for lenkede objekter plasseringen til originalfilen. Hvis kolonnen er for smal, forkortes banen på midten; hele banen vises når pekeren hviler på den.</li>
 
 
 <li><strong>Sortere:</strong> Klikk på en kolonneoverskrift sorterer etter den kolonnen; et nytt klikk reverserer rekkefølgen. Hold <strong>Skift</strong> nede for å legge til en kolonne som sekundærsortering &ndash; aktive kolonner viser pil og rekkefølgenummer (f.eks. <code>Album&darr;1</code>, <code>Artist&uarr;2</code>). Med <strong>Tilvalg-klikk</strong> på en aktiv kolonneoverskrift fjernes kolonnen fra sorteringen igjen. Høyreklikk på en kolonneoverskrift tilbyr <em>Tilbakestill sortering</em>, slik at det igjen sorteres bare etter hovedkolonnen. Hver spilleliste sorteres for seg; kolonnen <strong>Nr.</strong> &ndash; posisjonen i spillelisten &ndash; fører tilbake til den opprinnelige rekkefølgen.</li>
@@ -158,6 +158,11 @@
 
 <h3>Spille av video</h3>
 <p>Filmer åpnes i et eget videovindu; når en film er slutt, fortsetter avspillingen med neste spor, så sant <strong>Spill videre ved slutten</strong> er slått på for medietypen. Lydspor og undertekster kan du bytte i menyen <strong>Avspilling</strong>. Med <kbd>&#8984;&#8963;F</kbd> går du til fullskjermmodus.</p>
+
+<h3 id="lesen">Lese bøker</h3>
+<p>Dobbeltklikk på en bok for å åpne den i <strong>lesevinduet</strong> i sCollectPlay &ndash; PDF-er, EPUB-er og tegneserier i CBZ-format. Det som spilles, fortsetter å spille. Du blar med piltastene, med pilene nederst i vinduet og i EPUB-er med et klikk i venstre eller høyre marg på siden. Øverst i vinduet åpner <strong>&laquo;Innholdsfortegnelse&raquo;</strong> kapitlene; i EPUB-er stiller du under <strong>&laquo;Utseende&raquo;</strong> inn teksten (<strong>&laquo;Mindre tekst&raquo;</strong>, <strong>&laquo;Større tekst&raquo;</strong>) og <strong>&laquo;Bakgrunn&raquo;</strong>: <strong>&laquo;Lys&raquo;</strong>, <strong>&laquo;Sepia&raquo;</strong> eller <strong>&laquo;Mørk&raquo;</strong>. Vinduet husker størrelse og plassering; fullskjermmodus får du som i alle vinduer med den grønne knappen.</p>
+<p>sCollectPlay husker hvor du er &ndash; i PDF-er siden, i EPUB-er kapittelet og stedet i det, i tegneserier bildet &ndash; og åpner boken der igjen. Biblioteket endres ikke: stedet blir værende i sCollectPlay. Har sCollect allerede husket et sted for en bok, begynner sCollectPlay der første gang. Leser du til siste side, teller det som en avspilling, akkurat som et spor som er spilt til slutten, og neste gang begynner boken fra starten.</p>
+<p>Bøker med kopibeskyttelse og formater som lesevinduet ikke kjenner (for eksempel MOBI, AZW eller CBR), åpner sCollectPlay som før i standardappen.</p>
 
 <h3>Ekstern avspilling</h3>
 <p>Noen formater støttes ikke direkte av macOS eller AVFoundation. sCollectPlay oppdager dette og åpner disse filene automatisk i en ekstern spiller:</p>
@@ -215,7 +220,7 @@
 <li><strong>Opprette:</strong> Plusstegnet ved siden av <em>Mine spillelister</em> tilbyr <em>Ny spilleliste&hellip;</em> og <em>Ny smart spilleliste&hellip;</em>.</li>
 <li><strong>Fylle:</strong> <em>Legg til i spilleliste</em> i kontekstmenyen i sporlisten legger de merkede sporene til i en spilleliste eller oppretter en ny; i en egen spilleliste tar <em>Fjern fra spilleliste</em> dem ut igjen.</li>
 <li><strong>Smarte spillelister</strong> setter seg sammen selv etter regler; <em>Rediger</em> i kontekstmenyen endrer reglene.</li>
-<li><strong>Gi nytt navn, slette, sende til Apple Music, eksportere for VLC:</strong> via kontekstmenyen til spillelisten.</li>
+<li><strong>Gi nytt navn, slette, sende til Apple Music, eksportere for VLC:</strong> via kontekstmenyen til spillelisten. <strong>Rediger &gt; Angre</strong> (<kbd>&#8984;Z</kbd>) henter tilbake en slettet spilleliste.</li>
 </ul>
 <p>Egne spillelister lagrer sCollectPlay på denne Macen, aldri i biblioteket eller i XML-filen; sporene i dem finner den igjen via filbanen, også etter en ny skanning.</p>
 

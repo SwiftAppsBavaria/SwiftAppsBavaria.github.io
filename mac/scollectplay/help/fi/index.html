@@ -110,7 +110,7 @@
 <h3>Kappaleluettelo</h3>
 <ul>
 
-<li><strong>Mukauta sarakkeita:</strong> Napsauta sarakeotsikkoa hiiren kakkospainikkeella &gt; <em>Mukauta sarakkeita&hellip;</em> ja valitse näkyvät sarakkeet. Näkyvyys, järjestys ja leveydet ovat mediatyyppi- tai soittolistakohtaisia; sCollect-kirjastossa sCollectPlay ottaa sen sarakkeet lähtökohdaksi, ja omat muutoksesi se muistaa tällä Macilla.</li>
+<li><strong>Mukauta sarakkeita:</strong> Napsauta sarakeotsikkoa hiiren kakkospainikkeella &gt; <em>Mukauta sarakkeita&hellip;</em> ja valitse näkyvät sarakkeet. Näkyvyys, järjestys ja leveydet ovat mediatyyppi- tai soittolistakohtaisia; sCollect-kirjastossa sCollectPlay ottaa sen sarakkeet lähtökohdaksi, ja omat muutoksesi se muistaa tällä Macilla. Valinnainen sarake <strong>Polku</strong> näyttää, missä tiedosto sijaitsee levyllä &ndash; linkitetyillä kohteilla alkuperäisen tiedoston sijainnin. Jos sarake on liian kapea, polku lyhennetään keskeltä; koko polku tulee näkyviin, kun osoitin on sen päällä.</li>
 
 
 <li><strong>Lajittelu:</strong> Sarakeotsikon napsautus lajittelee sen mukaan; uusi napsautus kääntää järjestyksen. Pidä <strong>vaihtonäppäintä</strong> pohjassa lisätäksesi toisen sarakkeen toissijaiseksi lajitteluksi &ndash; aktiiviset sarakkeet näyttävät nuolen ja järjestysnumeron (esim. <code>Albumi&darr;1</code>, <code>Esittäjä&uarr;2</code>). <strong>Optio-osoitus</strong> aktiivisen sarakkeen otsikkoon poistaa sarakkeen lajittelusta. Otsikon kakkososoitus tarjoaa <em>Nollaa lajittelu</em>, jolloin lajitellaan taas vain pääsarakkeen mukaan. Jokainen soittolista lajitellaan erikseen; sen sarake <strong>Nro</strong> &ndash; sijainti soittolistassa &ndash; palauttaa alkuperäisen järjestyksen.</li>
@@ -158,6 +158,11 @@
 
 <h3>Videon toistaminen</h3>
 <p>Elokuvat avautuvat erillisessä videoikkunassa; elokuvan päätyttyä toisto jatkuu seuraavalla kappaleella, kunhan <strong>Jatka toistoa lopussa</strong> on käytössä sen mediatyypille. Ääniraitaa ja tekstitystä voit vaihtaa valikosta <strong>Toisto</strong>. Näppäimillä <kbd>&#8984;&#8963;F</kbd> siirryt koko näytön tilaan.</p>
+
+<h3 id="lesen">Kirjojen lukeminen</h3>
+<p>Kaksoisnapsautus kirjaan avaa sen sCollectPlayn <strong>lukuikkunaan</strong> &ndash; PDF- ja EPUB-tiedostot sekä CBZ-muotoiset sarjakuvat. Parhaillaan toistuva jatkuu sillä välin. Sivuja käännät nuolinäppäimillä, ikkunan alareunan nuolilla ja EPUB-tiedostoissa napsauttamalla sivun vasenta tai oikeaa reunaa. Ikkunan yläreunassa <strong>&laquo;Sisällysluettelo&raquo;</strong> avaa luvut; EPUB-tiedostoissa säädät kohdassa <strong>&laquo;Ulkoasu&raquo;</strong> tekstikokoa (<strong>&laquo;Pienempi teksti&raquo;</strong>, <strong>&laquo;Suurempi teksti&raquo;</strong>) ja kohdassa <strong>&laquo;Tausta&raquo;</strong> taustaa: <strong>&laquo;Vaalea&raquo;</strong>, <strong>&laquo;Seepia&raquo;</strong> tai <strong>&laquo;Tumma&raquo;</strong>. Ikkuna muistaa kokonsa ja sijaintinsa; koko näytön tilaan pääset kuten missä tahansa ikkunassa vihreällä painikkeella.</p>
+<p>sCollectPlay muistaa, mihin jäit &ndash; PDF-tiedostoissa sivun, EPUB-tiedostoissa luvun ja kohdan sen sisällä, sarjakuvissa kuvan &ndash; ja avaa kirjan taas siitä. Kirjastoon se ei tällöin muuta mitään: kohta pysyy sCollectPlayssa. Jos sCollect on jo muistanut kirjalle kohdan, sCollectPlay aloittaa ensimmäisellä avauskerralla siitä. Jos luet viimeiselle sivulle asti, se lasketaan toistokerraksi kuten loppuun soitettu kappale, ja seuraavalla kerralla kirja alkaa alusta.</p>
+<p>Kopiosuojatut kirjat ja muodot, joita lukuikkuna ei tunne (esimerkiksi MOBI, AZW tai CBR), sCollectPlay avaa kuten ennenkin oletusappiin.</p>
 
 <h3>Ulkoinen toisto</h3>
 <p>Joitakin muotoja macOS tai AVFoundation ei tue suoraan. sCollectPlay tunnistaa tämän ja avaa nämä tiedostot automaattisesti ulkoisessa toistimessa:</p>
@@ -215,7 +220,7 @@
 <li><strong>Luominen:</strong> Plus-painike kohdan <em>Omat soittolistat</em> vieressä tarjoaa vaihtoehdot <em>Uusi soittolista&hellip;</em> ja <em>Uusi älykäs soittolista&hellip;</em>.</li>
 <li><strong>Täyttäminen:</strong> Kappaleluettelon kontekstivalikon <em>Lisää soittolistalle</em> lisää merkityt kappaleet soittolistalle tai luo uuden; omassa soittolistassa <em>Poista soittolistalta</em> poistaa ne jälleen.</li>
 <li><strong>Älykkäät soittolistat</strong> kokoavat itsensä sääntöjen mukaan; kontekstivalikon <em>Muokkaa</em> muuttaa sääntöjä.</li>
-<li><strong>Nimeäminen uudelleen, poistaminen, lähettäminen Apple Musiciin, vieminen VLC:hen:</strong> soittolistan kontekstivalikosta.</li>
+<li><strong>Nimeäminen uudelleen, poistaminen, lähettäminen Apple Musiciin, vieminen VLC:hen:</strong> soittolistan kontekstivalikosta. <strong>Muokkaa &gt; Peru</strong> (<kbd>&#8984;Z</kbd>) palauttaa poistetun soittolistan.</li>
 </ul>
 <p>Omat soittolistat sCollectPlay tallentaa tälle Macille, ei koskaan kirjastoon tai XML-tiedostoon; niiden kappaleet se löytää uudelleen tiedostopolun avulla, myös uuden skannauksen jälkeen.</p>
 
